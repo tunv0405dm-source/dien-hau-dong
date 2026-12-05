@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
+    inputs:
+      ping_indexnow:
+        description: 'Force IndexNow ping even if already up to date'
+        required: false
+        default: 'true'
 
 permissions:
   contents: write
@@ -13,6 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check and sync web branch
+        id: sync
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -28,9 +34,11 @@ jobs:
 
           if [ "$UPSTREAM_SHA" = "$ORIGIN_SHA" ]; then
             echo "Already up to date."
+            echo "updated=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
+          echo "updated=true" >> "$GITHUB_OUTPUT"
           echo "New commits detected on upstream web. Syncing via GitHub merge-upstream API..."
           STATUS=$(curl -s -o /tmp/resp.json -w "%{http_code}" \
             -X POST \
@@ -52,3 +60,34 @@ jobs:
           cd repo.git
           git push --force "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" refs/heads/web:refs/heads/web
           echo "Synced web branch via git push!"
+
+      - name: Ping IndexNow (Bing, ChatGPT Search, Copilot, Yandex)
+        if: steps.sync.outputs.updated == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          if [ "${{ steps.sync.outputs.updated }}" = "true" ]; then
+            echo "Waiting 75s for Cloudflare Pages deployment before IndexNow ping..."
+            sleep 75
+          fi
+          python3 - <<'PYEOF'
+          import json, re, urllib.request
+          HOST = "daomau.adela.com.vn"
+          KEY = "f4c8b2e19a7d43c685e0a1b9d7c2f3e8"
+          sm = urllib.request.urlopen(f"https://{HOST}/sitemap.xml", timeout=20).read().decode("utf-8")
+          urls = sorted(set(re.findall(r"<loc>([^<]+)</loc>", sm)))
+          payload = json.dumps({
+              "host": HOST,
+              "key": KEY,
+              "keyLocation": f"https://{HOST}/{KEY}.txt",
+              "urlList": urls
+          }).encode("utf-8")
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={"Content-Type": "application/json; charset=utf-8"}
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  print(f"IndexNow submitted {len(urls)} URLs -> HTTP {resp.status}")
+          except Exception as e:
+              print(f"IndexNow ping warning (non-fatal): {e}")
+          PYEOF
