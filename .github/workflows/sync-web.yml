@@ -68,11 +68,13 @@ jobs:
             echo "Waiting 75s for Cloudflare Pages deployment before IndexNow ping..."
             sleep 75
           fi
+          curl -fsSL -A "Mozilla/5.0 (compatible; DaoMauIndexNow/1.0)" "https://daomau.adela.com.vn/sitemap.xml" -o /tmp/sitemap.xml \
+            || curl -fsSL "https://dien-hau-dong.pages.dev/sitemap.xml" -o /tmp/sitemap.xml
           python3 - <<'PYEOF'
           import json, re, urllib.request
           HOST = "daomau.adela.com.vn"
           KEY = "f4c8b2e19a7d43c685e0a1b9d7c2f3e8"
-          sm = urllib.request.urlopen(f"https://{HOST}/sitemap.xml", timeout=20).read().decode("utf-8")
+          sm = open("/tmp/sitemap.xml", "r", encoding="utf-8").read()
           urls = sorted(set(re.findall(r"<loc>([^<]+)</loc>", sm)))
           payload = json.dumps({
               "host": HOST,
@@ -83,11 +85,8 @@ jobs:
           req = urllib.request.Request(
               "https://api.indexnow.org/indexnow",
               data=payload,
-              headers={"Content-Type": "application/json; charset=utf-8"}
+              headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": "Mozilla/5.0"}
           )
-          try:
-              with urllib.request.urlopen(req, timeout=20) as resp:
-                  print(f"IndexNow submitted {len(urls)} URLs -> HTTP {resp.status}")
-          except Exception as e:
-              print(f"IndexNow ping warning (non-fatal): {e}")
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              print(f"IndexNow submitted {len(urls)} URLs -> HTTP {resp.status}")
           PYEOF
