@@ -187,7 +187,8 @@ ${faqHtml}
 
 <p style="margin-top:24px;display:flex;flex-wrap:wrap;gap:12px">
   <a class="nut" href="${rel(tu, '/pl/')}?ngu=${l}">${en0(l, 'Play Hầu Đồng Online', 'Vào Sân Đền 3D Tương Tác', '进入3D互动古庙')} →</a>
-  <a class="nut phu" href="${rel(tu, U.posts(l))}">${en0(l, 'Read All Heritage Guides', 'Đọc thêm bài viết di sản', '阅读更多文化指南')} →</a>
+  <a class="nut phu" href="${rel(tu, l === 'vi' ? '/vi/di-san/dao-mau-va-tu-phu/' : '/' + l + '/heritage/dao-mau-and-the-four-palaces/')}"></a>
+  <a class="nut phu" href="${rel(tu, U.posts(l))}"> →</a>
 </p>
 </article>`;
 

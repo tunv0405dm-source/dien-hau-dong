@@ -765,6 +765,17 @@ Tín chủ con lễ bạc tâm thành, cúi xin chứng giám!`,
 <li><b>Tra cứu thêm:</b> Xem bài hướng dẫn chung <a href="${rel(HUB_TU, '/vi/di-san/van-khan-di-le-den-phu-dau-nam-2027-sam-le-chay/')}">Văn khấn đi lễ đền phủ đầu năm 2027</a> hoặc <a href="${rel(HUB_TU, U.map('vi'))}">Bản đồ 100 Đền Phủ</a>.</li>
 </ul>
 
+<aside style="margin:24px 0;padding:16px 18px;border:1px solid rgba(246,220,150,.32);border-radius:12px;background:rgba(246,220,150,.05)">
+  <h2 style="margin:0 0 8px;font-size:1.08rem;color:#f6dc96">Tìm hiểu gốc rễ tín ngưỡng Đạo Mẫu</h2>
+  <p style="margin:0 0 10px;font-size:.95rem;opacity:.92">Để đi lễ đúng nghĩa và hiểu sâu về hệ thống thờ Mẫu Việt Nam:</p>
+  <ul style="margin:0;padding-left:18px;line-height:1.7">
+    <li><a href="${rel(HUB_TU, '/vi/')}"><b>Đạo Mẫu – Trang chủ &amp; Trải nghiệm Thờ Mẫu Tam phủ</b></a></li>
+    <li><a href="${rel(HUB_TU, '/vi/di-san/dao-mau-va-tu-phu/')}"><b>Đạo Mẫu và Tứ Phủ là gì?</b></a> (Tổng quan di sản UNESCO)</li>
+    <li><a href="${rel(HUB_TU, '/vi/di-san/phan-biet-tam-phu-va-tu-phu-dao-mau/')}"><b>Phân biệt Tam Phủ và Tứ Phủ trong Đạo Mẫu</b></a></li>
+    <li><a href="${rel(HUB_TU, '/vi/di-san/phep-tac-di-le-den-phu-dao-mau-luu-y/')}"><b>Phép tắc đi lễ đền phủ Đạo Mẫu</b></a></li>
+  </ul>
+</aside>
+
 <h2>Câu Hỏi Thường Gặp</h2>
 ${hubFaqHtml}
 </article>`;
@@ -859,6 +870,17 @@ ${faqHtml}
   <a class="nut phu" href="${rel(tu, '/pl/')}?ngu=vi">Sân Đền 3D Tương Tác</a>
   <a class="nut phu" href="${rel(tu, HUB_TU)}">Về Kho Văn Khấn (14 bài)</a>
 </div>
+
+<aside style="margin:24px 0;padding:16px 18px;border:1px solid rgba(246,220,150,.32);border-radius:12px;background:rgba(246,220,150,.05)">
+  <h2 style="margin:0 0 8px;font-size:1.08rem;color:#f6dc96">Tìm hiểu gốc rễ tín ngưỡng Đạo Mẫu</h2>
+  <p style="margin:0 0 10px;font-size:.95rem;opacity:.92">Để đi lễ đúng nghĩa và hiểu sâu về hệ thống thờ Mẫu Việt Nam:</p>
+  <ul style="margin:0;padding-left:18px;line-height:1.7">
+    <li><a href="${rel(tu, '/vi/')}"><b>Đạo Mẫu – Trang chủ &amp; Trải nghiệm Thờ Mẫu Tam phủ</b></a></li>
+    <li><a href="${rel(tu, '/vi/di-san/dao-mau-va-tu-phu/')}"><b>Đạo Mẫu và Tứ Phủ là gì?</b></a> (Tổng quan di sản UNESCO)</li>
+    <li><a href="${rel(tu, '/vi/di-san/phan-biet-tam-phu-va-tu-phu-dao-mau/')}"><b>Phân biệt Tam Phủ và Tứ Phủ trong Đạo Mẫu</b></a></li>
+    <li><a href="${rel(tu, '/vi/di-san/phep-tac-di-le-den-phu-dao-mau-luu-y/')}"><b>Phép tắc đi lễ đền phủ Đạo Mẫu</b></a></li>
+  </ul>
+</aside>
 
 <h2>Xem Thêm Văn Khấn Tết &amp; Đền Phủ Khác</h2>
 <div class="vk-cards">${relatedCards}</div>

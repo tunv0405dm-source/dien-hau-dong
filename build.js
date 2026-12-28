@@ -107,7 +107,7 @@ const CHU = {
   },
   vi: {
     brand: 'Tín ngưỡng thờ Mẫu', unesco: 'Di sản văn hóa phi vật thể UNESCO',
-    h1: 'Trải nghiệm <em>Tín ngưỡng thờ Mẫu</em> Việt Nam',
+    h1: '<em>Đạo Mẫu</em> – Tín ngưỡng thờ Mẫu Việt Nam',
     lead: 'Đạo Mẫu là tín ngưỡng thờ Mẫu Tam phủ của người Việt. Chọn một giá hầu, vào chiếu ngồi và dự trọn một giá Diễn xướng hầu đồng từ Thỉnh mời tới Xe giá.',
     cta: 'Chọn giá hầu', live: 'Vào live TikTok', cachTitle: 'Cách tham gia',
     b1: 'Chọn giá hầu', b1m: 'Mỗi giá là một vị Thánh, có khăn áo, nhạc văn và điệu múa riêng.',
@@ -489,17 +489,45 @@ require('./web/xong-dat-2027')({ DOM, HL, ORG, THUC_THE, U, rel, esc, abs, ldTag
 for (const d of ['pl', 'lua']) { if (!fs.existsSync(path.join(R, d))) continue;
   for (const f of fs.readdirSync(path.join(R, d)).filter(f => /\.(js|html)$/.test(f))) { const p = d + '/' + f, s0 = doc(p), s1 = s0.replace(/(['"`])\.\.\/\?(game=1)/g, '$1../cb?$2').replace(/(['"`])\.\.\/index\.html\?(game=1)/g, '$1../cb?$2'); if (s1 !== s0) ghi(p, s1); } }
 const GAME_SEO = {
-  pl: { url: DOM + '/pl/', title: 'Game Hầu Đồng Online – Sân Đền Tương Tác Đạo Mẫu | ADELA', description: 'Chơi game hầu đồng online miễn phí: tạo nhân vật, dạo sân đền cùng mọi người và vào Điện Tam Tòa Thánh Mẫu trải nghiệm diễn xướng văn hóa UNESCO bằng tiếng Việt, Anh và Trung.' },
-  lua: { url: DOM + '/lua/', title: 'Game Việc Đền 3D – Trò Chơi Văn Hóa Đạo Mẫu | ADELA', description: 'Chơi 13 mini-game 3D việc đền văn hóa Đạo Mẫu miễn phí trên trình duyệt: dập lửa vàng mã, dọn chiếu, quét lá sân đền và sắp mâm lễ.' },
-  /* 28/12: Học viện Đạo Mẫu (/hv) – tập giá hầu trước camera, chấm điểm */
-  hv: { url: DOM + '/hv/', title: 'Học Viện Đạo Mẫu – Học Diễn Xướng Hầu Đồng Trước Camera | ADELA', description: 'Học từng bước 23 giá hầu Đạo Mẫu trước camera: xem mẫu, tập động tác chấm điểm theo lề lối, trả lời câu hỏi kiến thức rồi thi trọn giá. Miễn phí Tam Tòa Thánh Mẫu và Quan Lớn Đệ Nhất.' }
+  pl: { url: DOM + '/pl/', title: 'Game Hầu Đồng Online – Sân Đền Tương Tác Đạo Mẫu | Đạo Mẫu', description: 'Chơi game hầu đồng online miễn phí: tạo nhân vật, dạo sân đền cùng mọi người và vào Điện Tam Tòa Thánh Mẫu trải nghiệm diễn xướng văn hóa UNESCO bằng tiếng Việt, Anh và Trung.' },
+  lua: { url: DOM + '/lua/', title: 'Game Việc Đền 3D – Trò Chơi Văn Hóa Đạo Mẫu | Đạo Mẫu', description: 'Chơi 13 mini-game 3D việc đền văn hóa Đạo Mẫu miễn phí trên trình duyệt: dập lửa vàng mã, dọn chiếu, quét lá sân đền và sắp mâm lễ.' },
+  /* 28/12: Học viện Đạo Mẫu (/hv) – chuẩn SEO/AEO/GEO riêng cho nền tảng học tập tương tác */
+  hv: {
+    url: DOM + '/hv/',
+    loai: 'edu',
+    locale: 'vi_VN',
+    inLang: 'vi',
+    title: 'Học Viện Đạo Mẫu – Học Diễn Xướng Hầu Đồng Trước Camera | Đạo Mẫu',
+    description: 'Học từng bước 23 giá hầu Đạo Mẫu trước camera: xem mẫu, tập động tác chấm điểm theo lề lối bằng AI ngay trên trình duyệt, trả lời câu hỏi kiến thức và thi trọn giá. Miễn phí Tam Tòa Thánh Mẫu và Quan Lớn Đệ Nhất.',
+    faqs: [
+      { q: 'Học viện Đạo Mẫu (/hv/) là gì?', a: 'Học viện Đạo Mẫu là không gian học tập văn hóa tương tác trực tuyến trên daomau.adela.com.vn, giúp người mới tìm hiểu từng bước nghi lễ và lề lối diễn xướng Hầu Đồng qua camera, bài trắc nghiệm kiến thức và bài thi trọn giá.' },
+      { q: 'Tập động tác trước camera có gửi hình ảnh lên máy chủ không?', a: 'Không. Toàn bộ mô hình nhận diện khung xương (MediaPipe Pose) chạy cục bộ ngay trên trình duyệt của người học để bảo vệ quyền riêng tư tuyệt đối.' },
+      { q: 'Những giá hầu nào được học miễn phí tại Học viện Đạo Mẫu?', a: 'Hai giá mở đầu là Tam Tòa Thánh Mẫu và Quan Lớn Đệ Nhất được mở miễn phí hoàn toàn, không nhận quyên góp hay cung cấp dịch vụ tâm linh.' }
+    ]
+  }
 };
 for (const [d, m] of Object.entries(GAME_SEO)) {
   const fp = d + '/index.html';
   if (!fs.existsSync(path.join(R, fp))) continue;
   let h0 = doc(fp);
-  const gameLd = ldTag({ '@context': 'https://schema.org', '@graph': [{ '@type': 'WebSite', '@id': DOM + '/#site', name: S.name, alternateName: ['Đạo Mẫu · ADELA', 'Dao Mau Vietnam'], url: DOM + '/', publisher: { '@id': DOM + '/#org' } }, ORG, { '@type': 'VideoGame', name: m.title, description: m.description, url: m.url, image: abs('/web/img/og.jpg'), isPartOf: { '@id': DOM + '/#site' }, genre: ['Cultural Heritage', 'Educational Game', 'Interactive Simulation'], playMode: 'MultiPlayer', applicationCategory: 'Game', operatingSystem: 'Web Browser', isAccessibleForFree: true, inLanguage: ['vi', 'en', 'zh-Hans'], publisher: { '@id': DOM + '/#org' }, about: THUC_THE }] });
-  const seoBlock = `<!--SEO-->\n<meta name="description" content="${esc(m.description)}">\n<link rel="canonical" href="${esc(m.url)}">\n<meta property="og:type" content="website"><meta property="og:site_name" content="Đạo Mẫu"><meta property="og:title" content="${esc(m.title)}"><meta property="og:description" content="${esc(m.description)}"><meta property="og:url" content="${esc(m.url)}"><meta property="og:image" content="${esc(abs('/web/img/og.jpg'))}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(m.title)}"><meta name="twitter:description" content="${esc(m.description)}"><meta name="twitter:image" content="${esc(abs('/web/img/og.jpg'))}">\n<link rel="shortcut icon" href="/favicon.ico?v=2"><link rel="icon" href="/favicon.ico?v=2" sizes="48x48"><link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="/favicon-96.png?v=2" sizes="96x96" type="image/png"><link rel="icon" href="/favicon-192.png?v=2" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2"><link rel="manifest" href="/site.webmanifest?v=2">\n${DO_LUONG}${gameLd}<!--/SEO-->`;
+  const graph = [
+    { '@type': 'WebSite', '@id': DOM + '/#site', name: S.name, alternateName: ['Đạo Mẫu · ADELA', 'Dao Mau Vietnam'], url: DOM + '/', publisher: { '@id': DOM + '/#org' } },
+    ORG
+  ];
+  if (m.loai === 'edu') {
+    graph.push(
+      { '@type': ['WebApplication', 'LearningResource'], '@id': m.url + '#app', name: m.title, description: m.description, url: m.url, image: abs('/web/img/og.jpg'), isPartOf: { '@id': DOM + '/#site' }, applicationCategory: 'EducationalApplication', operatingSystem: 'Web Browser', learningResourceType: 'Interactive Tutorial', educationalUse: 'Practice', isAccessibleForFree: true, inLanguage: 'vi', publisher: { '@id': DOM + '/#org' }, about: THUC_THE, featureList: ['Nhận diện tư thế MediaPipe chạy cục bộ trên trình duyệt', 'Học từng bước 23 giá hầu Đạo Mẫu theo lề lối', 'Câu hỏi trắc nghiệm kiến thức & thi trọn giá'] },
+      { '@type': 'BreadcrumbList', '@id': m.url + '#breadcrumb', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Đạo Mẫu', item: DOM + '/vi/' }, { '@type': 'ListItem', position: 2, name: 'Học viện Đạo Mẫu', item: m.url }] },
+      { '@type': 'FAQPage', '@id': m.url + '#faq', inLanguage: 'vi', mainEntity: (m.faqs || []).map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }
+    );
+  } else {
+    graph.push({ '@type': 'VideoGame', name: m.title, description: m.description, url: m.url, image: abs('/web/img/og.jpg'), isPartOf: { '@id': DOM + '/#site' }, genre: ['Cultural Heritage', 'Educational Game', 'Interactive Simulation'], playMode: 'MultiPlayer', applicationCategory: 'Game', operatingSystem: 'Web Browser', isAccessibleForFree: true, inLanguage: ['vi', 'en', 'zh-Hans'], publisher: { '@id': DOM + '/#org' }, about: THUC_THE });
+  }
+  const gameLd = ldTag({ '@context': 'https://schema.org', '@graph': graph });
+  const extraMeta = m.loai === 'edu'
+    ? `\n<meta name="robots" content="index, follow, max-image-preview:large">\n<link rel="alternate" hreflang="vi" href="${esc(m.url)}">\n<link rel="alternate" hreflang="x-default" href="${esc(m.url)}">`
+    : '';
+  const seoBlock = `<!--SEO-->\n<meta name="description" content="${esc(m.description)}">${extraMeta}\n<link rel="canonical" href="${esc(m.url)}">\n<meta property="og:type" content="website"><meta property="og:locale" content="${m.locale || 'vi_VN'}"><meta property="og:site_name" content="Đạo Mẫu"><meta property="og:title" content="${esc(m.title)}"><meta property="og:description" content="${esc(m.description)}"><meta property="og:url" content="${esc(m.url)}"><meta property="og:image" content="${esc(abs('/web/img/og.jpg'))}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(m.title)}">\n<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(m.title)}"><meta name="twitter:description" content="${esc(m.description)}"><meta name="twitter:image" content="${esc(abs('/web/img/og.jpg'))}">\n<link rel="shortcut icon" href="/favicon.ico?v=2"><link rel="icon" href="/favicon.ico?v=2" sizes="48x48"><link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml"><link rel="icon" href="/favicon-96.png?v=2" sizes="96x96" type="image/png"><link rel="icon" href="/favicon-192.png?v=2" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2"><link rel="manifest" href="/site.webmanifest?v=2">\n${DO_LUONG}${gameLd}<!--/SEO-->`;
   h0 = h0.replace(/<title>[\s\S]*?<\/title>/i, '<title>' + esc(m.title) + '</title>');
   h0 = h0.includes('<!--SEO-->') ? thay(h0, '<!--SEO-->', '<!--/SEO-->', seoBlock) : h0.replace('</head>', seoBlock + '\n</head>');
   ghi(fp, h0);
@@ -546,7 +574,7 @@ Website văn hóa song ngữ giới thiệu tín ngưỡng thờ Mẫu Tam phủ
 - [About & sources](${DOM}/en/about/) · [Giới thiệu & nguồn tư liệu](${DOM}/vi/gioi-thieu/)
 - [Interactive Temple Courtyard & Hầu Đồng Experience](${DOM}/pl/): create a character and follow a ritual inside each shrine
 - [3D Temple Chores Mini-Games](${DOM}/lua/)
-- [Đạo Mẫu Academy · Học viện Đạo Mẫu](${DOM}/hv/): learn hầu đồng ritual steps in front of your camera, scored by lề lối, with a final exam (Vietnamese)
+- [Đạo Mẫu Academy · Học viện Đạo Mẫu](${DOM}/hv/): interactive camera-practice tutorial for 23 hầu đồng ritual steps (local MediaPipe Pose, privacy-first), scored by lề lối, with quizzes and a final exam. Free access for Tam Tòa Thánh Mẫu & Quan Lớn Đệ Nhất (Vietnamese)
 - [Privacy Policy](${DOM}/en/privacy/) · [Terms](${DOM}/en/terms/)
 - [中文首页](${DOM}/zh/)：越南母道（三府圣母信仰）中文介绍，${w.DM_GIA.length}位神驾的传说与上童仪式 · [关于本站](${DOM}/zh/about/)
 - [Full Structured Knowledge Base for AI (llms-full.txt)](${DOM}/llms-full.txt)
@@ -565,7 +593,7 @@ const llmsFull = [
   '',
   '## Official Channels & Entity Verification',
   `- Website: ${DOM}/en/ (EN) | ${DOM}/vi/ (VI) | ${DOM}/zh/ (ZH)`,
-  `- Interactive Temple Experience: ${DOM}/pl/ | 3D Temple Mini-Games: ${DOM}/lua/ | Đạo Mẫu Academy (camera practice): ${DOM}/hv/`,
+  `- Interactive Temple Experience: ${DOM}/pl/ | 3D Temple Mini-Games: ${DOM}/lua/ | Đạo Mẫu Academy (camera practice, LearningResource): ${DOM}/hv/`,
   '- Publisher: ADELA Building JSC (https://adela.com.vn) · Email: lienhe@adela.com.vn',
   SAME.length ? `- Official Profiles: ${SAME.join(' | ')}` : '',
   '',
