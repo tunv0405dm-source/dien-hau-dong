@@ -144,6 +144,10 @@ Ngoài lời khấn, *Tập Văn Cúng Gia Tiên* còn lưu lại nhiều chi ti
 Hiểu đúng để không rơi vào mê tín: tránh chạy theo tâm lý sợ hãi "phải cúng đúng giờ này mới không gặp xui" hay đốt vàng mã quá mức gây lãng phí, khói bụi. Một chén nước trong, nén hương thơm, mâm cơm sạch và lòng thành thật sự luôn là lễ vật cao quý nhất trước bàn thờ tổ tiên.
 
 <aside class="pillar-box">
+  <strong>Công cụ Tết Đinh Mùi 2027 miễn phí:</strong>
+  Xem ngay <a href="/vi/tra-sao-giai-han-2027/">Tra cứu sao chiếu mệnh &amp; hạn năm 2027 + văn khấn cúng sao chuẩn</a> (chọn năm sinh 1940–2026, có nút sao chép 1 chạm), hoặc đối chiếu <a href="/vi/xong-dat-xuat-hanh-2027/">tuổi xông đất &amp; hướng xuất hành 2027</a>.
+</aside>
+<aside class="pillar-box">
   <strong>Tìm hiểu sâu hơn & thực hành di sản Đạo Mẫu:</strong>
   Nếu muốn đối chiếu văn khấn gia tiên tại nhà với hệ thống tín ngưỡng thờ Mẫu nơi đền phủ, bạn có thể đọc bài trụ cột <a href="/vi/di-san/dao-mau-va-tu-phu/">Đạo Mẫu và Tứ Phủ</a>, <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">Hầu Đồng là gì</a>, hoặc trải nghiệm thực hành từng bước vũ đạo miễn phí ngay trên trình duyệt tại <a href="/hv/">Học viện Đạo Mẫu</a>.
 </aside>
