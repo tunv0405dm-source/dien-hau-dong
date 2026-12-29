@@ -309,11 +309,21 @@ module.exports = function buildTraSao2027({ DOM, HL, ORG, THUC_THE, U, rel, esc,
       '</div>';
 
     var toast = document.getElementById('tsToast');
+    function copyText(txt, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(function () {
+          toast.textContent = msg;
+          setTimeout(function () { toast.textContent = ''; }, 2500);
+        }).catch(function () { fallbackCopy(txt, msg); });
+      } else { fallbackCopy(txt, msg); }
+    }
+    function fallbackCopy(txt, msg) {
+      var ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast.textContent = msg; setTimeout(function () { toast.textContent = ''; }, 2500); } catch (e) {}
+      document.body.removeChild(ta);
+    }
     document.getElementById('tsCopyBtn').onclick = function () {
-      navigator.clipboard.writeText(prayer).then(function () {
-        toast.textContent = 'Đã sao chép bài khấn!';
-        setTimeout(function () { toast.textContent = ''; }, 2500);
-      });
+      copyText(prayer, 'Đã sao chép bài khấn!');
       track('copy_van_khan_sao', { star: d.star.name, year: d.year, gender: d.gt });
     };
     document.getElementById('tsShareBtn').onclick = function () {
@@ -321,23 +331,22 @@ module.exports = function buildTraSao2027({ DOM, HL, ORG, THUC_THE, U, rel, esc,
       if (navigator.share) {
         navigator.share({ title: shareTitle, text: shareTitle + ' — xem văn khấn cúng sao chuẩn tại Đạo Mẫu.', url: shareUrl }).catch(function () {});
       } else {
-        navigator.clipboard.writeText(shareUrl).then(function () {
-          toast.textContent = 'Đã sao chép link kết quả!';
-          setTimeout(function () { toast.textContent = ''; }, 2500);
-        });
+        copyText(shareUrl, 'Đã sao chép link kết quả!');
       }
       track('share_sao_2027', { star: d.star.name, year: d.year, gender: d.gt });
     };
   }
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
+  function runCalc(shouldTrack) {
     var y = parseInt(ySel.value, 10) || 2002;
     var gt = gSel.value === 'nu' ? 'nu' : 'nam';
     var d = calc(y, gt);
     render(d, true);
-    track('tra_sao_2027_submit', { year: y, gender: gt, star: d.star.name, han: d.han ? d.han.name : 'none' });
-  });
+    if (shouldTrack) track('tra_sao_2027_submit', { year: y, gender: gt, star: d.star.name, han: d.han ? d.han.name : 'none' });
+  }
+  form.addEventListener('submit', function (e) { e.preventDefault(); runCalc(true); });
+  ySel.addEventListener('change', function () { runCalc(true); });
+  gSel.addEventListener('change', function () { runCalc(true); });
 
   render(calc(parseInt(ySel.value, 10), gSel.value), false);
 })();

@@ -100,7 +100,8 @@ module.exports = function buildXongDat2027({ DOM, HL, ORG, THUC_THE, U, rel, esc
 <p style="background:rgba(230,181,82,.08);border-left:3px solid #e6b552;border-radius:8px;padding:12px 15px;font-size:.93rem"><b>Góc nhìn văn hóa (“Kính mà không mê — Tin mà vẫn tự chủ”):</b> Tục xông đất và xem hướng xuất hành là nét đẹp gửi gắm niềm vui, sự khởi đầu thuận hòa đầu năm. Thực tế, người mang lại “vía tốt” nhất chính là người sống tử tế, vui vẻ và chân thành — tuyệt đối không nên căng thẳng hay mê tín nếu không trùng tuổi.</p>
 
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px">
-  <a class="nut" href="${rel(TU_XD, '/vi/van-khan/')}">📚 Kho Văn Khấn Tết 2027 (14 bài) →</a>
+  <a class="nut" href="${rel(TU_XD, '/vi/tra-sao-giai-han-2027/')}">⭐ Tra cứu Sao &amp; Hạn 2027 →</a>
+  <a class="nut phu" href="${rel(TU_XD, '/vi/van-khan/')}">📚 Kho Văn Khấn Tết 2027 (14 bài)</a>
   <a class="nut phu" href="${rel(TU_XD, '/vi/tra-cuu-di-le-2027/')}">Tra cứu đền theo mong cầu</a>
   <a class="nut phu" href="${rel(TU_XD, '/vi/lich-mo-hoi-va-kieng-ky-di-le-dau-xuan-2027/')}">Lịch mở hội &amp; 5 kiêng kỵ 2027</a>
   <a class="nut phu" href="${rel(TU_XD, '/vi/di-le-dau-nam-2027/')}">Cẩm nang đi lễ đầu năm</a>
@@ -150,6 +151,7 @@ ${faqXdHtml}
   var KHAC = { Kim:'Mộc', Mộc:'Thổ', Thổ:'Thủy', Thủy:'Hỏa', Hỏa:'Kim' };
   var HOP_2027 = { 'Hợi':3, 'Mão':3, 'Ngọ':3, 'Mùi':2, 'Dần':1, 'Tỵ':1, 'Thân':1, 'Dậu':1, 'Tý':1 };
   var XUNG_2027 = { 'Sửu':1, 'Thìn':1, 'Tuất':1 };
+  var LUC_XUNG = { 'Tý':'Ngọ','Ngọ':'Tý','Sửu':'Mùi','Mùi':'Sửu','Dần':'Thân','Thân':'Dần','Mão':'Dậu','Dậu':'Mão','Thìn':'Tuất','Tuất':'Thìn','Tỵ':'Hợi','Hợi':'Tỵ' };
   var TEMPLES = {
     'Tý':['Đền Bà Chúa Kho (Bắc Ninh)','/vi/van-khan/van-khan-den-ba-chua-kho-2027/'],
     'Sửu':['Phủ Tây Hồ (Hà Nội)','/vi/van-khan/van-khan-phu-tay-ho-2027/'],
@@ -173,6 +175,7 @@ ${faqXdHtml}
   }
   function scoreGuest(host, g){
     if (XUNG_2027[g.chi]) return -99;
+    if (LUC_XUNG[host.chi] === g.chi) return -99;
     if (g.y === host.y) return -5;
     var s = 0, reasons = [];
     if (g.chi === 'Ngọ') { s += 4; reasons.push('Lục hợp Ngọ–Mùi'); }
@@ -219,10 +222,10 @@ ${faqXdHtml}
     document.getElementById('xd-temple').innerHTML = '⛩ <b style="color:#f6dc96">Gợi ý đền phủ đi lễ đầu năm cho tuổi ' + h.chi + ':</b> <a href="' + tp[1] + '" style="color:#f6dc96;text-decoration:underline">' + tp[0] + '</a> · <a href="/vi/tra-cuu-di-le-2027/" style="color:#eadccd;text-decoration:underline">Tra cứu thêm 10 đền phủ</a>';
     ok.textContent = '';
     var shareUrl = location.origin + location.pathname + '?nam=' + h.y;
-    lastText = 'Tra cứu Xông Đất Tết Đinh Mùi 2027 (Mùng 1: 06/02/2027)\nGia chủ: ' + h.y + ' (' + h.cc + ' — ' + h.napAm + ')\n\nTop tuổi đẹp xông đất:\n' +
-      picked.map(function(p, i){ return (i+1) + '. ' + p.g.cc + ' (' + p.g.y + ') — ' + p.why; }).join('\n') +
-      '\n\nHướng xuất hành Mùng 1: Hỷ Thần Tây Nam · Tài Thần Chính Đông\nGiờ đẹp sáng Mùng 1: Thìn (07–09h), Tỵ (09–11h)\nĐền gợi ý: ' + tp[0] +
-      '\n\nXem chi tiết cho năm sinh của bạn: ' + shareUrl;
+    lastText = 'Tra cứu Xông Đất Tết Đinh Mùi 2027 (Mùng 1: 06/02/2027)\\nGia chủ: ' + h.y + ' (' + h.cc + ' — ' + h.napAm + ')\\n\\nTop tuổi đẹp xông đất:\\n' +
+      picked.map(function(p, i){ return (i+1) + '. ' + p.g.cc + ' (' + p.g.y + ') — ' + p.why; }).join('\\n') +
+      '\\n\\nHướng xuất hành Mùng 1: Hỷ Thần Tây Nam · Tài Thần Chính Đông\\nGiờ đẹp sáng Mùng 1: Thìn (07–09h), Tỵ (09–11h)\\nĐền gợi ý: ' + tp[0] +
+      '\\n\\nXem chi tiết cho năm sinh của bạn: ' + shareUrl;
     if (push && history.replaceState) history.replaceState(null, '', '?nam=' + h.y);
   }
   function cp(s){
