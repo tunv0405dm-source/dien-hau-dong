@@ -23,7 +23,7 @@ const POSTS = { en: dsMd('content/en/posts'), vi: dsMd('content/vi/posts'), zh: 
 for (const l of ['en', 'vi', 'zh']) POSTS[l] = POSTS[l].filter(p => p.published && p.slug && p.title).sort((a, b) => ngayISO(b.date).localeCompare(ngayISO(a.date)));
 const LANGS = ['en', 'vi', 'zh'], KHAC = { en: 'vi', vi: 'en', zh: 'vi' }; /* 04/12 anh Linh: thêm tiếng Trung giản thể (/zh/) */
 const HL = { en: 'en', vi: 'vi', zh: 'zh-Hans' }, NHAN = { en: 'EN', vi: 'VI', zh: '中文' };
-const ORG = { '@type': 'Organization', '@id': DOM + '/#org', name: 'Đạo Mẫu · ADELA', alternateName: 'ADELA Building JSC – Dự án Di sản Đạo Mẫu', url: DOM + '/', parentOrganization: { '@type': 'Organization', '@id': 'https://adela.com.vn/#organization', name: 'ADELA Building JSC', url: 'https://adela.com.vn/' }, logo: { '@type': 'ImageObject', url: DOM + '/favicon-512.png', width: 512, height: 512 }, email: 'lienhe@adela.com.vn', address: { '@type': 'PostalAddress', streetAddress: 'Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng', addressLocality: 'Hà Nội', addressCountry: 'VN' }, areaServed: 'Worldwide' };
+const ORG = { '@type': 'Organization', '@id': DOM + '/#org', name: 'Đạo Mẫu', alternateName: 'ADELA Building JSC – Dự án Di sản Đạo Mẫu', url: DOM + '/', parentOrganization: { '@type': 'Organization', '@id': 'https://adela.com.vn/#organization', name: 'ADELA Building JSC', url: 'https://adela.com.vn/' }, logo: { '@type': 'ImageObject', url: DOM + '/favicon-512.png', width: 512, height: 512 }, email: 'lienhe@adela.com.vn', address: { '@type': 'PostalAddress', streetAddress: 'Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng', addressLocality: 'Hà Nội', addressCountry: 'VN' }, areaServed: 'Worldwide' };
 const OG = { en: 'en_US', vi: 'vi_VN', zh: 'zh_CN' };
 const SAME = [].concat(S.sameAs || [], S.tiktok ? [S.tiktok] : []).filter(u => /^https?:\/\//.test(u)); if (SAME.length) ORG.sameAs = SAME;
 /* Cụm thực thể văn hoá cho Google & AI (03/12 góp ý anh Tú) */
@@ -49,7 +49,7 @@ const GEO_DEN = {
 const placeLd = (d, l) => ({ '@type': 'LandmarksOrHistoricalBuildings', name: l === 'vi' ? d.name : d.en, address: { '@type': 'PostalAddress', addressLocality: d.loc, addressCountry: 'VN' }, geo: { '@type': 'GeoCoordinates', latitude: d.lat, longitude: d.lng } });
 /* Mã đo lường: điền trong Pages CMS (Cài đặt chung) thì mọi trang tự gắn */
 /* 09/12 (mail anh Tú): copy đoạn > 80 ký tự thì tự nối dòng nguồn; không chặn bôi đen, không chặn bot */
-const COPY_NGUON = `<script>document.addEventListener('copy',function(e){try{var t=String(getSelection()||'');if(t.length<=80||!e.clipboardData)return;var u=location.href.split('#')[0];e.clipboardData.setData('text/plain',t+'\\n\\nNguồn: Đạo Mẫu · ADELA ('+u+')');e.preventDefault()}catch(_){}});</script>\n`;
+const COPY_NGUON = `<script>document.addEventListener('copy',function(e){try{var t=String(getSelection()||'');if(t.length<=80||!e.clipboardData)return;var u=location.href.split('#')[0];e.clipboardData.setData('text/plain',t+'\\n\\nNguồn: Đạo Mẫu ('+u+')');e.preventDefault()}catch(_){}});</script>\n`;
 const DO_LUONG = (/^G-[A-Z0-9]+$/.test(S.ga4_id || '') ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${S.ga4_id}');(function(){var l=0;function g(){if(l)return;l=1;var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=${S.ga4_id}';document.head.appendChild(s)}['pointerdown','scroll','keydown'].forEach(function(e){window.addEventListener(e,g,{once:1,passive:1})});window.addEventListener('load',function(){setTimeout(g,3000)},{once:1})})();</script>\n` : '') + (/^[a-f0-9]{20,}$/i.test(S.cf_analytics_token || '') ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${S.cf_analytics_token}"}'></script>\n` : '') + (S.bingVerify ? `<meta name="msvalidate.01" content="${esc(S.bingVerify)}">\n` : '');
 /* Đường dẫn từng trang theo ngôn ngữ (bắt đầu bằng /) */
 const U = {
@@ -154,7 +154,7 @@ for (const l of LANGS) {
       { q: 'What is Đạo Mẫu (Vietnamese Mother Goddess worship)?', a: 'Đạo Mẫu is Vietnam\'s indigenous Mother Goddess tradition honoring maternal deities governing Heaven, Mountains & Forests, Water, and Earth (Four Palaces / Tứ Phủ), inscribed by UNESCO in 2016 as Intangible Cultural Heritage of Humanity.' },
       { q: 'What happens during a Hầu Đồng ritual?', a: 'Hầu Đồng is a living ceremonial performance where a spirit medium (Thanh Đồng), accompanied by live Chầu Văn folk music and ceremonial attendants (Hầu Dâng), embodies revered historical and natural deities through symbolic costumes, dances, and blessings.' },
       { q: 'What are the Four Palaces (Tứ Phủ) and their colors?', a: 'The Four Palaces symbolize four natural realms: Heaven (Thiên Phủ, crimson red), Mountains & Forests (Nhạc Phủ, forest green), Water (Thoải Phủ, pure white), and Earth (Địa Phủ, imperial yellow).' },
-      { q: 'Is the Đạo Mẫu · ADELA digital heritage platform free to use?', a: 'Yes. All 22 trilingual ritual guides, cultural articles, the 2026–2028 festival calendar, the 100-shrine map, open data, and 3D temple experiences are 100% free, non-commercial, and educational—with no donations or fortune-telling services.' }
+      { q: 'Is the Đạo Mẫu digital heritage platform free to use?', a: 'Yes. All 22 trilingual ritual guides, cultural articles, the 2026–2028 festival calendar, the 100-shrine map, open data, and 3D temple experiences are 100% free, non-commercial, and educational—with no donations or fortune-telling services.' }
     ],
     vi: [
       { q: 'Tín ngưỡng Thờ Mẫu (Đạo Mẫu) của người Việt là gì?', a: 'Đạo Mẫu là tín ngưỡng bản địa tôn vinh các vị Thánh Mẫu và chư vị anh linh cai quản bốn miền tự nhiên Trời, Rừng núi, Sông nước, Đất đai (Tứ phủ), được UNESCO ghi danh là Di sản Văn hóa Phi vật thể đại diện của nhân loại năm 2016.' },
@@ -170,7 +170,7 @@ for (const l of LANGS) {
     ]
   }[l] || [];
   const ld = ldTag({ '@context': 'https://schema.org', '@graph': [
-    { '@type': 'WebSite', '@id': DOM + '/#site', name: S.name, alternateName: ['Đạo Mẫu · ADELA', 'Dao Mau Vietnam'], url: DOM + '/', inLanguage: ['en', 'vi', 'zh-Hans'], description: seo.pages.home.en.description, publisher: { '@id': DOM + '/#org' }, about: THUC_THE },
+    { '@type': 'WebSite', '@id': DOM + '/#site', name: S.name, alternateName: ['Dao Mau Vietnam', 'Đạo Mẫu Việt Nam'], url: DOM + '/', inLanguage: ['en', 'vi', 'zh-Hans'], description: seo.pages.home.en.description, publisher: { '@id': DOM + '/#org' }, about: THUC_THE },
     ORG,
     { '@type': 'CollectionPage', '@id': url, url, name: h.title, description: h.description, inLanguage: HL[l], isPartOf: { '@id': DOM + '/#site' }, primaryImageOfPage: abs('/web/img/og.jpg'),
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '#di-san h2', '#home-faq'] },
@@ -512,7 +512,7 @@ for (const [d, m] of Object.entries(GAME_SEO)) {
   if (!fs.existsSync(path.join(R, fp))) continue;
   let h0 = doc(fp);
   const graph = [
-    { '@type': 'WebSite', '@id': DOM + '/#site', name: S.name, alternateName: ['Đạo Mẫu · ADELA', 'Dao Mau Vietnam'], url: DOM + '/', publisher: { '@id': DOM + '/#org' } },
+    { '@type': 'WebSite', '@id': DOM + '/#site', name: S.name, alternateName: ['Dao Mau Vietnam', 'Đạo Mẫu Việt Nam'], url: DOM + '/', publisher: { '@id': DOM + '/#org' } },
     ORG
   ];
   if (m.loai === 'edu') {
@@ -716,7 +716,7 @@ ghi('404.html', `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>404 – Không tìm thấy trang | Đạo Mẫu · ADELA</title>
+<title>404 – Không tìm thấy trang | Đạo Mẫu</title>
 <meta name="robots" content="noindex, nofollow">
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#160807;color:#f6ecdf;font:16px/1.6 system-ui,-apple-system,sans-serif;padding:24px;text-align:center}.box{max-width:520px;background:#241010;border:1px solid rgba(230,181,82,.35);border-radius:18px;padding:32px 26px}h1{margin:0 0 8px;font:700 44px/1.1 Georgia,serif;color:#f6dc96}p{margin:0 0 22px;color:#c9b8a6}.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}a{display:inline-block;padding:10px 18px;border-radius:10px;background:#e6b552;color:#2a1206;font-weight:600;text-decoration:none}a.sub{background:transparent;color:#f6dc96;border:1px solid rgba(230,181,82,.45)}</style>
 </head>
