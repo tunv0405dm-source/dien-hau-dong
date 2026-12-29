@@ -71,6 +71,8 @@ faq:
 <h2>4. Tra Cứu Tọa Độ &amp; Lịch Tiệc Trực Tuyến</h2>
 <p>Anh chị có thể xem vị trí chính xác của Đền Kiếp Bạc cùng 14 đền phủ lớn trên <a href="/vi/ban-do/">Bản đồ 15 Đền Phủ Đạo Mẫu</a>, đồng bộ ngày giỗ Cha – giỗ Mẹ 2026–2028 tại <a href="/vi/lich-tiec/">Lịch Tiệc Đạo Mẫu</a>, dạo trước <a href="/pl/?ngu=vi">Sân Đền Tương Tác 3D</a> hoặc tải dữ liệu mở tại <a href="/vi/du-lieu-mo/">Kho Dữ Liệu Mở (CC BY 4.0)</a>.</p>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Đọc sâu &amp; thực hành:</strong> Để nắm vững gốc rễ tín ngưỡng thờ Mẫu, bạn có thể xem thêm <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a>, <a href="/hv/">Học viện Đạo Mẫu</a> (thực hành từng bước giá hầu miễn phí trước camera, bảo mật ngay trên trình duyệt).</p></aside>
 <h2>Nguồn Tham Khảo</h2>
 <ul>
 <li>UNESCO Di sản Văn hóa Phi vật thể (2016): <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener"><em>Thực hành Tín ngưỡng Thờ Mẫu Tam phủ của người Việt</em> (ICH #01064)</a>.</li>

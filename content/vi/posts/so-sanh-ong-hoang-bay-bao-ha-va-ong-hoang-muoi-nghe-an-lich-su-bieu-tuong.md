@@ -111,6 +111,8 @@ faq:
 </ul>
 <p>Để lên lịch hành hương chuẩn xác, bạn có thể đối chiếu <a href="/vi/lich-tiec/">Lịch Tiệc Đạo Mẫu 2026–2028</a>, tra tọa độ GPS trên <a href="/vi/ban-do/">Bản đồ 100 Đền Phủ Toàn quốc</a> và xem thêm hướng dẫn tại bài <a href="/vi/di-san/den-bao-ha-lao-cai-va-den-song-son-thanh-hoa-den-phu-hanh-huong/">Đền Bảo Hà &amp; Đền Sòng Sơn</a>.</p>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Khám phá trụ cột Đạo Mẫu:</strong> <a href="/vi/di-san/dao-mau-va-tu-phu/">Đạo Mẫu và Tứ Phủ</a> · <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a> · <a href="/hv/">Học viện Đạo Mẫu</a> — tư liệu di sản UNESCO miễn phí, không mê tín.</p></aside>
 <h2>Tài liệu tham khảo</h2>
 <ul>
 <li>UNESCO (2016), <i>Practices related to the Viet beliefs in the Mother Goddesses of Three Realms</i>.</li>

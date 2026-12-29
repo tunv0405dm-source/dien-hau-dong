@@ -96,6 +96,8 @@ faq:
 <h2>5. Trải Nghiệm Kiến Trúc Điện Thờ 3D &amp; Kho Dữ Liệu Mở</h2>
 <p>Anh chị có thể trực tiếp dạo bước ngắm kiến trúc sân đền ngay trên trình duyệt tại <a href="/pl/?ngu=vi">Sân Đền Tương Tác 3D Đạo Mẫu</a>, định vị 14 di tích lịch sử trên <a href="/vi/ban-do/">Bản đồ 14 Đền Phủ Đạo Mẫu</a>, theo dõi lịch lễ hội tại <a href="/vi/lich-tiec/">Lịch Tiệc 2026–2028</a> hoặc tải bộ tọa độ chuẩn tại <a href="/vi/du-lieu-mo/">Kho Dữ Liệu Di Sản Mở (CC BY 4.0)</a>.</p>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Đọc sâu &amp; thực hành:</strong> Để nắm vững gốc rễ tín ngưỡng thờ Mẫu, bạn có thể xem thêm <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a>, <a href="/hv/">Học viện Đạo Mẫu</a> (thực hành từng bước giá hầu miễn phí trước camera, bảo mật ngay trên trình duyệt).</p></aside>
 <h2>Nguồn Tham Khảo &amp; Tư Liệu</h2>
 <ul>
 <li>UNESCO Di sản Văn hóa Phi vật thể (2016): <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener"><em>Thực hành Tín ngưỡng Thờ Mẫu Tam phủ của người Việt</em> (ICH #01064)</a>.</li>

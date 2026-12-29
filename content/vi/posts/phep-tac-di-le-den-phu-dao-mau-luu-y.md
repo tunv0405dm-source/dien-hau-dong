@@ -83,6 +83,8 @@ faq:
 <li><b>Làm quen không gian đền trước chuyến đi:</b> Anh/chị có thể dạo thử <a href="/pl/?ngu=vi">Sân Đền Tương Tác 3D miễn phí</a> hoặc trải nghiệm 13 trò chơi văn hóa tại <a href="/lua/?ngu=vi">Game Việc Đền 3D</a> ngay trên trình duyệt để hình dung trực quan bố cục đền phủ truyền thống.</li>
 </ul>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Khám phá trụ cột Đạo Mẫu:</strong> <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a> · <a href="/hv/">Học viện Đạo Mẫu</a> — tư liệu di sản UNESCO miễn phí, không mê tín.</p></aside>
 <h2>Nguồn tham khảo văn hóa</h2>
 <ul>
 <li>Hồ sơ Di sản văn hóa phi vật thể đại diện của nhân loại — UNESCO (2016): <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener">Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt</a>.</li>

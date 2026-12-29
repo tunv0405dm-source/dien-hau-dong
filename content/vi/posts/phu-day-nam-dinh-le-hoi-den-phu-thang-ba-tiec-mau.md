@@ -68,6 +68,8 @@ faq:
 <li><b>Trải nghiệm trước tại nhà:</b> Trước khi về Nam Định, bạn có thể dạo thử <a href="/pl/">Game Hầu Đồng Online – Sân Đền Tương Tác 3D</a>, chơi <a href="/lua/">Việc Đền 3D</a> hoặc tra cứu nhanh thuật ngữ tại <a href="/vi/tu-dien/">Từ Điển Đạo Mẫu</a> hoàn toàn miễn phí.</li>
 </ul>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Đọc sâu &amp; thực hành:</strong> Để nắm vững gốc rễ tín ngưỡng thờ Mẫu, bạn có thể xem thêm <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a>, <a href="/hv/">Học viện Đạo Mẫu</a> (thực hành từng bước giá hầu miễn phí trước camera, bảo mật ngay trên trình duyệt).</p></aside>
 <h2>Tài Liệu Tham Khảo &amp; Nguồn Tư Liệu</h2>
 <ul>
 <li>UNESCO Intangible Cultural Heritage (2016): <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener">Thực hành Tín ngưỡng Thờ Mẫu Tam phủ của người Việt</a> (Hồ sơ số 01064).</li>

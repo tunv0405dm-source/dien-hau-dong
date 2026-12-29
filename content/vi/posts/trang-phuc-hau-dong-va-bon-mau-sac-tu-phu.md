@@ -96,6 +96,8 @@ faq:
 <h2>Khám phá trực quan 22 giá hầu và cổ phục Tứ phủ</h2>
 <p>Giữ gìn vẻ đẹp trang phục hầu đồng chính là giữ gìn nghệ thuật dệt lụa, thêu tay, thổ cẩm và âm nhạc dân gian Việt Nam một cách chuẩn mực, không phô trương hay thương mại hóa. Bạn có thể xem chi tiết sắc áo, điển tích và lời văn chầu của từng vị trong thư viện <a href="/vi/">22 giá hầu trên daomau.adela.com.vn</a>, lên lộ trình <a href="/vi/di-san/du-lich-trai-nghiem-van-hoa-dao-mau-mien-bac/">du lịch văn hóa 6 đền phủ miền Bắc</a>, hoặc thử sức trực tiếp tại <a href="/pl/?ngu=vi">Sân đền tương tác miễn phí</a> để hiểu thêm về di sản UNESCO này.</p>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Đọc sâu &amp; thực hành:</strong> Để nắm vững gốc rễ tín ngưỡng thờ Mẫu, bạn có thể xem thêm <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a>, <a href="/hv/">Học viện Đạo Mẫu</a> (thực hành từng bước giá hầu miễn phí trước camera, bảo mật ngay trên trình duyệt).</p></aside>
 <h2>Tài liệu tham khảo chính thống</h2>
 <ul>
   <li>Hồ sơ Di sản Văn hóa Phi vật thể UNESCO (2016) — <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener">Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt</a>.</li>

@@ -95,6 +95,8 @@ faq:
 <h2>Trải nghiệm âm nhạc Chầu văn chuẩn mực ngay trên web</h2>
 <p>Bảo tồn Chầu văn đúng bản sắc nghĩa là trân trọng giá trị văn học, âm nhạc và lịch sử trong từng câu hát, tách bạch hoàn toàn khỏi thương mại hóa. Bạn có thể lắng nghe âm điệu đặc trưng gắn với từng vị Thánh ngay trong thư viện giá hầu trên <a href="/vi/">daomau.adela.com.vn</a>, tìm hiểu thêm <a href="/vi/di-san/tin-nguong-ban-dia-viet-nam-dao-mau-tu-phu/">vị thế riêng của Đạo Mẫu Việt Nam</a>, hoặc bước vào <a href="/pl/?ngu=vi">Sân đền tương tác miễn phí</a> để thưởng thức trực tiếp.</p>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Đọc sâu &amp; thực hành:</strong> Để nắm vững gốc rễ tín ngưỡng thờ Mẫu, bạn có thể xem thêm <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a>, <a href="/hv/">Học viện Đạo Mẫu</a> (thực hành từng bước giá hầu miễn phí trước camera, bảo mật ngay trên trình duyệt).</p></aside>
 <h2>Tài liệu tham khảo chính thống</h2>
 <ul>
   <li>Hồ sơ Di sản Văn hóa Phi vật thể UNESCO (2016) — <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener">Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt</a>.</li>

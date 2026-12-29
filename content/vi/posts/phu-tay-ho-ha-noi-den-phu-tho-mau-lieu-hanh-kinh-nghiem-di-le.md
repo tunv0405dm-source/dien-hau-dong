@@ -100,6 +100,8 @@ faq:
 <h2>5. Khám Phá Không Gian Điện Thờ 3D Trước Khi Đến Hồ Tây</h2>
 <p>Trước khi trực tiếp đến chiêm bái Phủ Tây Hồ, anh chị và du khách quốc tế có thể dạo bước ngay trên trình duyệt tại <a href="/pl/?ngu=vi">Sân Đền Tương Tác 3D Đạo Mẫu</a>, tra cứu ý nghĩa từng danh xưng tại <a href="/vi/tu-dien/">Từ điển Văn hóa Đạo Mẫu</a>, hoặc tải dữ liệu tọa độ mở 14 đền phủ tại <a href="/vi/du-lieu-mo/">Kho Dữ Liệu Di Sản Mở (CC BY 4.0)</a>.</p>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Gợi ý tiếp theo:</strong> Kết hợp tìm hiểu <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a> và <a href="/hv/">Học viện Đạo Mẫu</a> để hiểu trọn vẹn tinh thần văn hóa Đạo Mẫu theo lề lối truyền thống.</p></aside>
 <h2>Nguồn Tham Khảo &amp; Tư Liệu</h2>
 <ul>
 <li>UNESCO Di sản Văn hóa Phi vật thể (2016): <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener"><em>Thực hành Tín ngưỡng Thờ Mẫu Tam phủ của người Việt</em> (Hồ sơ ICH #01064)</a>.</li>

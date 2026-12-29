@@ -40,6 +40,8 @@ faq:
   <li>Trải nghiệm miễn phí tại <a href="/pl/?ngu=vi">Sân đền tương tác &amp; Game Hầu đồng online</a> hoặc <a href="/lua/?ngu=vi">Việc đền 3D</a>.</li>
 </ul>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Đọc sâu &amp; thực hành:</strong> Để nắm vững gốc rễ tín ngưỡng thờ Mẫu, bạn có thể xem thêm <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a>, <a href="/hv/">Học viện Đạo Mẫu</a> (thực hành từng bước giá hầu miễn phí trước camera, bảo mật ngay trên trình duyệt).</p></aside>
 <h2>Tài liệu tham khảo chính thống</h2>
 <ul>
   <li>Hồ sơ Di sản Văn hóa Phi vật thể UNESCO (2016) — <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener">Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt</a>.</li>

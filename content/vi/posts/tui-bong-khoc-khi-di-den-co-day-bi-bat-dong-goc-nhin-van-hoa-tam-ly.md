@@ -114,6 +114,8 @@ faq:
 <li><b>Nhớ lấy quyền tự chủ của chính mình:</b> Bạn luôn có quyền nói "không" trước bất kỳ lời phán hù dọa, lời mời "mở phủ gấp" hay yêu cầu tài chính nào khiến bạn cảm thấy bất an và bị dồn ép.</li>
 </ol>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Gợi ý tiếp theo:</strong> Kết hợp tìm hiểu <a href="/vi/di-san/dao-mau-va-tu-phu/">Đạo Mẫu và Tứ Phủ</a> và <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a> và <a href="/hv/">Học viện Đạo Mẫu</a> để hiểu trọn vẹn tinh thần văn hóa Đạo Mẫu theo lề lối truyền thống.</p></aside>
 <h2>Tài liệu tham khảo</h2>
 <ul>
 <li>UNESCO (2016), <i>Practices related to the Viet beliefs in the Mother Goddesses of Three Realms</i>, Danh sách Di sản Văn hóa Phi vật thể Đại diện của Nhân loại.</li>

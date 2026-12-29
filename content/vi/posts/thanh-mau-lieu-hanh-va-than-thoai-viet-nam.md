@@ -90,6 +90,8 @@ faq:
 <p>Giữa bối cảnh xã hội phong kiến xưa vốn nặng tư tưởng trọng nam khinh nữ, việc người Việt tôn vinh <b>Thánh Mẫu Liễu Hạnh</b> lên hàng Tứ Bất Tử là một hiện tượng văn hóa đặc sắc: đó là lời khẳng định cho trí tuệ, khát vọng tự chủ, lòng bao dung và vai trò trung tâm của người phụ nữ trong gia đình lẫn cộng đồng.</p>
 <p>Ngày nay, di sản ấy tiếp tục ngân vang mỗi mùa lễ hội tháng Ba (<i>"Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ"</i>) qua từng làn điệu <a href="/vi/di-san/dien-xuong-hau-dong-va-chau-van/">hát Chầu văn</a> chuẩn mực. Bạn có thể đọc chi tiết tích <a href="/vi/gia/tam-toa-thanh-mau/">Tam Tòa Thánh Mẫu</a>, khám phá thư viện các giá hầu trên <a href="/vi/">daomau.adela.com.vn</a>, hoặc dạo bước trong <a href="/pl/?ngu=vi">Sân đền tương tác miễn phí</a> để cảm nhận trọn vẹn chiều sâu văn hóa Việt.</p>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Đọc sâu &amp; thực hành:</strong> Để nắm vững gốc rễ tín ngưỡng thờ Mẫu, bạn có thể xem thêm <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a>, <a href="/hv/">Học viện Đạo Mẫu</a> (thực hành từng bước giá hầu miễn phí trước camera, bảo mật ngay trên trình duyệt).</p></aside>
 <h2>Tài liệu tham khảo chính thống</h2>
 <ul>
   <li>Hồ sơ Di sản Văn hóa Phi vật thể UNESCO (2016) — <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener">Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt</a>.</li>

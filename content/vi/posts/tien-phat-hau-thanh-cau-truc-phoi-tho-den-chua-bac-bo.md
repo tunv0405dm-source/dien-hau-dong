@@ -102,6 +102,8 @@ faq:
 
 <p>Bạn có thể tham khảo thêm quy tắc ứng xử tại <a href="/vi/di-san/phep-tac-di-le-den-phu-dao-mau-luu-y/">Phép tắc đi lễ đền phủ Đạo Mẫu</a>, tra cứu tọa độ di tích tại <a href="/vi/ban-do/">Bản đồ 100 Đền Phủ Toàn quốc</a>, đối chiếu ngày tiệc trên <a href="/vi/lich-tiec/">Lịch Tiệc 2026–2028</a> hoặc xem bộ thuật ngữ song ngữ tại <a href="/vi/tu-dien/">Từ điển Đạo Mẫu</a>.</p>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Gợi ý tiếp theo:</strong> Kết hợp tìm hiểu <a href="/vi/di-san/dao-mau-va-tu-phu/">Đạo Mẫu và Tứ Phủ</a> và <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a> và <a href="/hv/">Học viện Đạo Mẫu</a> để hiểu trọn vẹn tinh thần văn hóa Đạo Mẫu theo lề lối truyền thống.</p></aside>
 <h2>Tài liệu tham khảo</h2>
 <ul>
 <li>UNESCO (2016), <i>Practices related to the Viet beliefs in the Mother Goddesses of Three Realms</i> (ICH #01064).</li>

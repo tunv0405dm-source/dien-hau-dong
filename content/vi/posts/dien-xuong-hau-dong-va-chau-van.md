@@ -41,6 +41,8 @@ faq:
   <li>Dự giá hầu và chơi miễn phí tại <a href="/pl/?ngu=vi">Sân đền tương tác (Game Hầu đồng online)</a>.</li>
 </ul>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Gợi ý tiếp theo:</strong> Kết hợp tìm hiểu <a href="/vi/di-san/dao-mau-va-tu-phu/">Đạo Mẫu và Tứ Phủ</a> và <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a> và <a href="/hv/">Học viện Đạo Mẫu</a> để hiểu trọn vẹn tinh thần văn hóa Đạo Mẫu theo lề lối truyền thống.</p></aside>
 <h2>Tài liệu tham khảo chính thống</h2>
 <ul>
   <li>Hồ sơ UNESCO (2016) — <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener">ich.unesco.org (Ref. 01064)</a>.</li>

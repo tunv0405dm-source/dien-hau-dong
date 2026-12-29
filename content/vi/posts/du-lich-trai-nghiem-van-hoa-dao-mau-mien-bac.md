@@ -116,3 +116,5 @@ faq:
   <li><b>GS.TS. Ngô Đức Thịnh</b> (Viện Nghiên cứu Văn hóa Việt Nam): Các công trình nghiên cứu học thuật về <i>Đạo Mẫu Việt Nam</i> và hệ thống điện thần Tứ phủ.</li>
   <li><b>Bộ Văn hóa, Thể thao và Du lịch</b> (<a href="https://bvhttdl.gov.vn" target="_blank" rel="noopener noreferrer">bvhttdl.gov.vn</a>) &amp; <b>Báo Nhân Dân</b> (<a href="https://nhandan.vn" target="_blank" rel="noopener noreferrer">nhandan.vn</a>): Tư liệu chuỗi hoạt động kỷ niệm 10 năm UNESCO ghi danh Tín ngưỡng Thờ Mẫu Tam phủ tại Phủ Dầy (30/11 – 01/12/2026).</li>
 </ul>
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Gợi ý tiếp theo:</strong> Kết hợp tìm hiểu <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a> và <a href="/hv/">Học viện Đạo Mẫu</a> để hiểu trọn vẹn tinh thần văn hóa Đạo Mẫu theo lề lối truyền thống.</p></aside>

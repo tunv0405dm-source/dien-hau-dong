@@ -98,3 +98,5 @@ faq:
   <li><b>Cục Di sản Văn hóa – Bộ Văn hóa, Thể thao và Du lịch</b> (<a href="https://dsvh.gov.vn" target="_blank" rel="noopener noreferrer">dsvh.gov.vn</a>): Tư liệu về di sản Tín ngưỡng Thờ Mẫu Tam phủ và di sản kiến trúc tín ngưỡng cổ truyền Bắc Bộ.</li>
   <li><b>Bảo tàng Lịch sử Quốc gia</b> (<a href="https://baotanglichsu.vn" target="_blank" rel="noopener noreferrer">baotanglichsu.vn</a>): Tư liệu nghiên cứu về mô hình kiến trúc truyền thống <i>"Tiền Phật hậu Thánh / Tiền Phật hậu Mẫu"</i> tại Việt Nam.</li>
 </ul>
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Khám phá trụ cột Đạo Mẫu:</strong> <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a> · <a href="/hv/">Học viện Đạo Mẫu</a> — tư liệu di sản UNESCO miễn phí, không mê tín.</p></aside>

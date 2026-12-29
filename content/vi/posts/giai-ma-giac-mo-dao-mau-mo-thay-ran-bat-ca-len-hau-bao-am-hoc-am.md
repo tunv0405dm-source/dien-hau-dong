@@ -79,6 +79,8 @@ faq:
 <figcaption>Giấc ngủ ngon, tâm trí sáng suốt và lối sống thiện lành luôn là nền tảng vững chắc nhất của sự bình an (Minh họa văn hóa tạo bằng AI).</figcaption>
 </figure>
 
+
+<aside class="pillar-box" style="margin:22px 0;padding:14px 18px;border-left:3px solid #e6b552;background:rgba(230,181,82,.08);border-radius:0 10px 10px 0"><p style="margin:0;line-height:1.6"><strong>Khám phá trụ cột Đạo Mẫu:</strong> <a href="/vi/di-san/hau-dong-la-gi-cau-truc-van-hau-nghe-thuat-va-hieu-lam/">cấu trúc một vấn Hầu Đồng</a> · <a href="/hv/">Học viện Đạo Mẫu</a> — tư liệu di sản UNESCO miễn phí, không mê tín.</p></aside>
 <h2>Nguồn Tham Khảo</h2>
 <ul>
 <li>UNESCO Di sản Văn hóa Phi vật thể (2016): <a href="https://ich.unesco.org/en/RL/practices-related-to-the-viet-beliefs-in-the-mother-goddesses-of-three-realms-01064" target="_blank" rel="noopener"><em>Thực hành Tín ngưỡng Thờ Mẫu Tam phủ của người Việt</em> (ICH #01064)</a>.</li>
