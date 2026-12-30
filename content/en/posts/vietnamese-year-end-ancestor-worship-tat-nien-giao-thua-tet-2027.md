@@ -22,27 +22,27 @@ faq:
   a: 'Known as the thu phuc (prostrating reverence), the worshipper stands straight with palms joined at forehead level, bows smoothly to place both joined hands on the mat, lowers the forehead toward the hands, and rises steadily by bending the right knee for support. After three rounds of incense, offerings are respectfully cleared.'
 ---
 
-Vietnamese year-end ancestor worship for **Tết Đinh Mùi 2027** unfolds as a connected cycle of gratitude—from the **Kitchen Gods farewell (30 January 2027)** through **Lễ Chạp (tomb tending)**, **Lễ Tất Niên (year-end family feast)**, and **Giao Thừa / Lễ Trừ Tịch (New Year's Eve, 5 February 2027)** into **Mồng 1 Tết (6 February 2027)**. Crucially, the 12th lunar month of **Bính Ngọ 2026** has **only 29 days**—there is **no 30th day of Tết** in 2027.
+Vietnamese year-end ancestor worship for <strong>Tết Đinh Mùi 2027</strong> unfolds as a connected cycle of gratitude—from the <strong>Kitchen Gods farewell (30 January 2027)</strong> through <strong>Lễ Chạp (tomb tending)</strong>, <strong>Lễ Tất Niên (year-end family feast)</strong>, and <strong>Giao Thừa / Lễ Trừ Tịch (New Year's Eve, 5 February 2027)</strong> into <strong>Mồng 1 Tết (6 February 2027)</strong>. Crucially, the 12th lunar month of <strong>Bính Ngọ 2026</strong> has <strong>only 29 days</strong>—there is <strong>no 30th day of Tết</strong> in 2027.
 
-Drawing on the classic Vietnamese compilation *Tập Văn Cúng Gia Tiên (Văn Khấn Nôm Tại Nhà)* (edited by Minh Thắng and reviewed by Venerable Thích Thiên Phong, Hồng Đức Publishing House), this guide preserves the authentic **three-part structure**—*Cultural Meaning, Offerings, and Prayer Structure*—while approaching ritual from a dignified, non-superstitious heritage perspective.
+Drawing on the classic Vietnamese compilation *Tập Văn Cúng Gia Tiên (Văn Khấn Nôm Tại Nhà)* (edited by Minh Thắng and reviewed by Venerable Thích Thiên Phong, Hồng Đức Publishing House), this guide preserves the authentic <strong>three-part structure</strong>—*Cultural Meaning, Offerings, and Prayer Structure*—while approaching ritual from a dignified, non-superstitious heritage perspective.
 
 ## 1. Verified Lunar–Solar Dates for Tết Đinh Mùi 2027
 
 | Ritual | Lunar Date | Solar Date | Cultural Focus |
 | :--- | :--- | :--- | :--- |
-| **Ông Công Ông Táo (Kitchen Gods)** | 23/12 Bính Ngọ | Saturday, **30 Jan 2027** | Farewell offering to the household hearth deities |
-| **Lễ Chạp (Tomb Offering)** | 23–29/12 Bính Ngọ | **30 Jan – 05 Feb 2027** | Cleaning graves, inviting ancestors home for Tết |
-| **Lễ Tất Niên (Year-End Feast)** | Afternoon 29/12 | Friday, **05 Feb 2027** | Altar cleaning, closing the year (no 30th lunar day) |
-| **Giao Thừa (Lễ Trừ Tịch)** | Night of 29/12 | Night **05 Feb** → **06 Feb 2027** | Outdoor handover rite & indoor ancestral welcome |
-| **Mồng 1 Tết Đinh Mùi** | 01/01 Đinh Mùi | Saturday, **06 Feb 2027** | First morning prayer of the Year of the Goat |
-| **Rằm tháng Giêng (Lantern Festival)** | 15/01 Đinh Mùi | Saturday, **20 Feb 2027** | Full moon offering & spring temple visits |
+| <strong>Ông Công Ông Táo (Kitchen Gods)</strong> | 23/12 Bính Ngọ | Saturday, <strong>30 Jan 2027</strong> | Farewell offering to the household hearth deities |
+| <strong>Lễ Chạp (Tomb Offering)</strong> | 23–29/12 Bính Ngọ | <strong>30 Jan – 05 Feb 2027</strong> | Cleaning graves, inviting ancestors home for Tết |
+| <strong>Lễ Tất Niên (Year-End Feast)</strong> | Afternoon 29/12 | Friday, <strong>05 Feb 2027</strong> | Altar cleaning, closing the year (no 30th lunar day) |
+| <strong>Giao Thừa (Lễ Trừ Tịch)</strong> | Night of 29/12 | Night <strong>05 Feb</strong> → <strong>06 Feb 2027</strong> | Outdoor handover rite & indoor ancestral welcome |
+| <strong>Mồng 1 Tết Đinh Mùi</strong> | 01/01 Đinh Mùi | Saturday, <strong>06 Feb 2027</strong> | First morning prayer of the Year of the Goat |
+| <strong>Rằm tháng Giêng (Lantern Festival)</strong> | 15/01 Đinh Mùi | Saturday, <strong>20 Feb 2027</strong> | Full moon offering & spring temple visits |
 
 ## 2. Household Ancestor Worship vs. Đạo Mẫu Temple Heritage
 
-International visitors often confuse domestic family altars with Vietnam's **Đạo Mẫu (Mother Goddess religion)**. Both reflect deep gratitude and historical continuity, yet they occupy distinct cultural spaces:
+International visitors often confuse domestic family altars with Vietnam's <strong>Đạo Mẫu (Mother Goddess religion)</strong>. Both reflect deep gratitude and historical continuity, yet they occupy distinct cultural spaces:
 
-- **Household ancestor worship** sits at the heart of the Vietnamese home, blending Buddhist opening invocations (*Nam mô A Di Đà Phật*), Confucian filial hierarchy, and local territorial guardians (*Thổ Công*, *Táo Quân*, *Thành Hoàng*).
-- **Đạo Mẫu (Three Realms / Four Palaces)** is Vietnam's indigenous UNESCO-recognized intangible cultural heritage practiced at public temples (*đền, phủ*) through ceremonial music (**Chầu Văn**) and commemorative ritual performance (**Hầu Đồng**). Explore the distinction in [Three Realms vs. Four Palaces](/en/heritage/three-realms-vs-four-palaces-vietnam-folk-religion/) and [What Is Hầu Đồng?](/en/heritage/what-is-hau-dong-ceremony-structure-art-myths-vietnam/).
+- <strong>Household ancestor worship</strong> sits at the heart of the Vietnamese home, blending Buddhist opening invocations (*Nam mô A Di Đà Phật*), Confucian filial hierarchy, and local territorial guardians (*Thổ Công*, *Táo Quân*, *Thành Hoàng*).
+- <strong>Đạo Mẫu (Three Realms / Four Palaces)</strong> is Vietnam's indigenous UNESCO-recognized intangible cultural heritage practiced at public temples (*đền, phủ*) through ceremonial music (<strong>Chầu Văn</strong>) and commemorative ritual performance (<strong>Hầu Đồng</strong>). Explore the distinction in [Three Realms vs. Four Palaces](/en/heritage/three-realms-vs-four-palaces-vietnam-folk-religion/) and [What Is Hầu Đồng?](/en/heritage/what-is-hau-dong-ceremony-structure-art-myths-vietnam/).
 
 ![Neat Vietnamese offering tray with fresh fruits, flowers, and betel leaves for traditional household rites (AI-generated cultural illustration)](/web/img/uploads/bai6-offerings-tray.webp)
 *Simple, clean, and sincere offerings form the foundation of both Lễ Chạp and year-end ancestral rites (AI-generated cultural illustration).*
@@ -50,39 +50,39 @@ International visitors often confuse domestic family altars with Vietnam's **Đ�
 ## 3. Core Year-End Rites: The Classic Three-Part Framework
 
 ### Lễ Chạp (Tomb Tending & Invitation)
-- **Meaning:** Families clean family tombs, add fresh soil, thank the local Earth Guardian (*Thổ Thần*), and formally invite ancestral spirits home for the New Year. Families living far away can perform the invitation at the home altar around noon (the Hour of the Horse).
-- **Offerings:** Incense, fresh flowers, betel nuts and leaves, modest symbolic paper offerings, and a neat vegetarian or savory tray.
-- **Prayer Structure:** Opens with threefold Buddhist invocation, addresses the Heavenly Courts, Annual Tai Sui, Village Tutelary Deity, Earth Guardian, and Five Directions (*Ngũ Phương – Ngũ Thổ*), names the departed ancestors, and expresses humble filial gratitude.
+- <strong>Meaning:</strong> Families clean family tombs, add fresh soil, thank the local Earth Guardian (*Thổ Thần*), and formally invite ancestral spirits home for the New Year. Families living far away can perform the invitation at the home altar around noon (the Hour of the Horse).
+- <strong>Offerings:</strong> Incense, fresh flowers, betel nuts and leaves, modest symbolic paper offerings, and a neat vegetarian or savory tray.
+- <strong>Prayer Structure:</strong> Opens with threefold Buddhist invocation, addresses the Heavenly Courts, Annual Tai Sui, Village Tutelary Deity, Earth Guardian, and Five Directions (*Ngũ Phương – Ngũ Thổ*), names the departed ancestors, and expresses humble filial gratitude.
 
 ### Lễ Tất Niên (Year-End Closing Meal)
-- **Meaning:** Performed on the afternoon of the final lunar day (29/12 in 2027), after thoroughly cleaning the altar (*bao sái*) and decorating the house with peach blossoms or kumquat trees. Classic Nôm prayers preserve poetic four-line parallel verse capturing the turning of the seasons: *winter ends, the year closes, spring approaches, the new year arrives.*
-- **Offerings:** Fresh flowers, candles, betel tray, rice wine, square *bánh chưng*, and a wholesome family meal.
+- <strong>Meaning:</strong> Performed on the afternoon of the final lunar day (29/12 in 2027), after thoroughly cleaning the altar (*bao sái*) and decorating the house with peach blossoms or kumquat trees. Classic Nôm prayers preserve poetic four-line parallel verse capturing the turning of the seasons: *winter ends, the year closes, spring approaches, the new year arrives.*
+- <strong>Offerings:</strong> Fresh flowers, candles, betel tray, rice wine, square *bánh chưng*, and a wholesome family meal.
 
 ![Traditional Vietnamese altar courtyard setting emphasizing quiet reverence and etiquette (AI-generated cultural illustration)](/web/img/uploads/bai6-altar-courtyard-etiquette.webp)
 *Quiet, dignified ritual spaces unite living generations with family memory (AI-generated cultural illustration).*
 
 ### Giao Thừa (Lễ Trừ Tịch) & the 12 Annual Celestial Officials
-Performed at the midnight transition from the Hour of the Pig to the Hour of the Rat, Vietnamese tradition conducts the **outdoor courtyard ceremony first** to mark the annual handover of the **12 Hành Khiển (Celestial Envoys)** and **Phán Quan (Recorders)**, followed by the **indoor altar rite**:
+Performed at the midnight transition from the Hour of the Pig to the Hour of the Rat, Vietnamese tradition conducts the <strong>outdoor courtyard ceremony first</strong> to mark the annual handover of the <strong>12 Hành Khiển (Celestial Envoys)</strong> and <strong>Phán Quan (Recorders)</strong>, followed by the <strong>indoor altar rite</strong>:
 
 | Lunar Year | Celestial Envoy (*Hành Khiển*) | Commander (*Hành binh*) | Recorder (*Phán quan*) | Role at Midnight 2027 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bính Ngọ (2026)** | **Tần Vương** | Thiên Mao | Ngọc Tào | Outgoing envoy (bid farewell) |
-| **Đinh Mùi (2027)** | **Tống Vương** | Ngũ Đạo | Lâm Tào | Incoming envoy (welcomed) |
+| <strong>Bính Ngọ (2026)</strong> | <strong>Tần Vương</strong> | Thiên Mao | Ngọc Tào | Outgoing envoy (bid farewell) |
+| <strong>Đinh Mùi (2027)</strong> | <strong>Tống Vương</strong> | Ngũ Đạo | Lâm Tào | Incoming envoy (welcomed) |
 
 ![Traditional northern Vietnamese wooden ancestral altar prepared for Year-End Tet Dinh Mui 2027 with bronze incense burner, five-fruit tray, and peach blossoms (AI-generated cultural illustration)](/web/img/uploads/bai25-gia-tien-cover.jpg)
 *Welcoming the incoming Year of the Goat with quiet reverence (AI-generated cultural illustration).*
 
 ## 4. Traditional Etiquette Notes Preserved in Vietnamese Manuals
 
-- **Tiên Thường & Cát Kỵ:** For family death anniversaries (*giỗ*), incense is kept lit from the eve (*Tiên Thường*) through the anniversary day itself (*Cát Kỵ*).
-- **Receiving Guest Offerings:** When relatives bring flowers, incense, or fruit, younger family members place the gifts onto the altar *before* guests step forward to bow.
-- **Reciprocal Respect:** Guests typically perform **four bows and three clasped-hand gestures (4 lạy 3 vái)** while the host stands beside the altar returning the courtesy (*đáp lễ*).
-- **Thế thủ phục (Traditional Prostration):** Palms joined at forehead level, bending smoothly to place joined hands on the mat, rising with the right knee bent for balance.
-- **Three Rounds of Incense:** Only after three incense cycles burn down does the host offer the closing bow and invite the extended family to share the meal and stories of those who came before.
+- <strong>Tiên Thường & Cát Kỵ:</strong> For family death anniversaries (*giỗ*), incense is kept lit from the eve (*Tiên Thường*) through the anniversary day itself (*Cát Kỵ*).
+- <strong>Receiving Guest Offerings:</strong> When relatives bring flowers, incense, or fruit, younger family members place the gifts onto the altar *before* guests step forward to bow.
+- <strong>Reciprocal Respect:</strong> Guests typically perform <strong>four bows and three clasped-hand gestures (4 lạy 3 vái)</strong> while the host stands beside the altar returning the courtesy (*đáp lễ*).
+- <strong>Thế thủ phục (Traditional Prostration):</strong> Palms joined at forehead level, bending smoothly to place joined hands on the mat, rising with the right knee bent for balance.
+- <strong>Three Rounds of Incense:</strong> Only after three incense cycles burn down does the host offer the closing bow and invite the extended family to share the meal and stories of those who came before.
 
 ## 5. Contemporary Reflection: Reverence Without Superstition
 
-True Vietnamese ancestor veneration is neither anxious rule-following nor extravagant paper burning. At its core, it is a **mindful cultural pause**—a moment to express gratitude, settle lingering tensions from the old year, and step into the new year grounded in family solidarity.
+True Vietnamese ancestor veneration is neither anxious rule-following nor extravagant paper burning. At its core, it is a <strong>mindful cultural pause</strong>—a moment to express gratitude, settle lingering tensions from the old year, and step into the new year grounded in family solidarity.
 
 <aside class="pillar-box">
   <strong>Explore Vietnam's Living Heritage:</strong>

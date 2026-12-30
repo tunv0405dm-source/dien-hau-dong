@@ -84,7 +84,7 @@ Trong khoảnh khắc thiêng liêng giao hòa đất trời, gia đình chúng 
 Cúi xin các Ngài và Gia tiên chứng giám lòng thành, phù hộ cho đại gia đình chúng con một năm mới mạnh khỏe, bình an, tâm trí sáng suốt, vợ chồng hòa thuận, con cháu hiếu thảo và mọi việc chân chính đều hanh thông thuận lợi.
 
 Tín chủ con lễ bạc tâm thành, cúi xin chứng giám!`,
-      intro: 'Năm Bính Ngọ 2026 có tháng Chạp thiếu (29 ngày), vì vậy đêm Giao thừa đón Tết Đinh Mùi 2027 rơi vào **tối Thứ Sáu, ngày 05/02/2027 Dương lịch**. Khoảnh khắc chuyển giao năm mới là dịp thiêng liêng để mỗi gia đình quây quần, gác lại mọi bộn bề cũ và gửi gắm lời chúc lành tới tổ tiên và người thân.',
+      intro: 'Năm Bính Ngọ 2026 có tháng Chạp thiếu (29 ngày), vì vậy đêm Giao thừa đón Tết Đinh Mùi 2027 rơi vào <strong>tối Thứ Sáu, ngày 05/02/2027 Dương lịch</strong>. Khoảnh khắc chuyển giao năm mới là dịp thiêng liêng để mỗi gia đình quây quần, gác lại mọi bộn bề cũ và gửi gắm lời chúc lành tới tổ tiên và người thân.',
       history: 'Lễ trừ tịch (cúng Giao thừa) mang ý nghĩa "tiễn cựu nghênh tân" — khép lại những điều chưa trọn vẹn của năm cũ và mở cửa đón luồng sinh khí mới. Theo nếp cổ truyền Việt Nam, gia đình thường đặt một mâm lễ nhỏ ngoài sân/ban công trước, sau đó thắp hương mời gia tiên trong nhà cùng sum họp đón xuân.',
       order: [
         ['1. Mâm lễ ngoài trời (ban công/hiên sạch)', 'Bánh chưng hoặc mâm ngũ quả, hoa tươi, chén trà/nước sạch, xôi chè nhẹ', 'Nếu trời gió hoặc ở chung cư, đặt gọn ở ban công và tránh lửa/khói lớn'],
@@ -132,7 +132,7 @@ Nhân ngày đầu xuân năm mới Đinh Mùi 2027, chúng con cùng toàn th�
 Bước vào năm mới, chúng con xin nguyện giữ trọn đạo hiếu, sống đoàn kết yêu thương, làm ăn chân chính và giúp đỡ lẫn nhau. Cúi mong các Ngài và Gia tiên chứng giám lòng thành, phù hộ cho cả gia đình một năm mới mạnh khỏe, bình an, trí tuệ minh mẫn và mọi việc hanh thông tốt đẹp.
 
 Tín chủ con lễ bạc tâm thành, cúi xin chứng giám!`,
-      intro: 'Sáng **Mùng 1 Tết Đinh Mùi 2027 (Thứ Bảy, 06/02/2027 DL)** là thời khắc bình yên và rộn ràng nhất trong năm. Trước khi chúc Tết họ hàng hay đi lễ đền phủ, việc cả nhà cùng dâng nén hương thơm lên ban thờ gia tiên là nét đẹp văn hóa gắn kết nhiều thế hệ người Việt.',
+      intro: 'Sáng <strong>Mùng 1 Tết Đinh Mùi 2027 (Thứ Bảy, 06/02/2027 DL)</strong> là thời khắc bình yên và rộn ràng nhất trong năm. Trước khi chúc Tết họ hàng hay đi lễ đền phủ, việc cả nhà cùng dâng nén hương thơm lên ban thờ gia tiên là nét đẹp văn hóa gắn kết nhiều thế hệ người Việt.',
       history: 'Tết Nguyên Đán không chỉ là cột mốc chuyển giao thời gian mà còn là ngày hội của đạo hiếu và tình thân. Khác với các lời khấn nặng về cầu tài lợi, văn khấn Mùng 1 truyền thống luôn đặt lời tri ân tổ tiên và lời chúc bình an gia đạo lên hàng đầu.',
       order: [
         ['Ban thờ Thần linh & Gia tiên', 'Hoa tươi (đào, cúc, lay ơn), mâm ngũ quả, bánh chưng, trà nóng, nước sạch hoặc mâm cơm sum họp', 'Bày trí cân đối, sạch sẽ, không che khuất bát hương'],
@@ -182,7 +182,7 @@ Nhân ngày Lễ Thượng Nguyên đầu năm, chúng con thành tâm sắm s�
 Chúng con xin nguyện trong suốt năm Đinh Mùi 2027 giữ tâm bình an, làm nhiều việc thiện lành, sống biết sẻ chia và chăm lo chu đáo cho gia đình. Cúi mong chứng giám lòng thành, phù hộ cho gia đạo mạnh khỏe, hòa thuận, tâm trí sáng suốt và mọi việc hanh thông.
 
 Tín chủ con lễ bạc tâm thành, cúi xin chứng giám!`,
-      intro: 'Dân gian có câu **"Lễ Phật quanh năm không bằng Rằm tháng Giêng"**. Năm Đinh Mùi 2027, ngày **Rằm tháng Giêng (15/01 ÂL) rơi đúng Thứ Bảy, 20/02/2027 Dương lịch** — rất thuận tiện để gia đình sum họp làm lễ Thượng Nguyên tại nhà hoặc cùng nhau du xuân thanh tịnh.',
+      intro: 'Dân gian có câu <strong>"Lễ Phật quanh năm không bằng Rằm tháng Giêng"</strong>. Năm Đinh Mùi 2027, ngày <strong>Rằm tháng Giêng (15/01 ÂL) rơi đúng Thứ Bảy, 20/02/2027 Dương lịch</strong> — rất thuận tiện để gia đình sum họp làm lễ Thượng Nguyên tại nhà hoặc cùng nhau du xuân thanh tịnh.',
       history: 'Tết Nguyên Tiêu (đêm rằm đầu tiên của năm) gắn liền với ước vọng về ánh sáng, sự viên mãn và khởi đầu trong lành. Trong truyền thống Việt Nam, mâm lễ Rằm tháng Giêng thường ưu tiên đồ chay nhẹ nhàng như chè trôi nước, xôi gấc, hoa tươi và trái cây sạch.',
       order: [
         ['Ban thờ gia tiên tại nhà', 'Hoa tươi, ngũ quả, nước tinh khiết, chè trôi nước hoặc mâm lễ chay gọn nhẹ', 'Cúng chính ngày 15/01 ÂL (20/02/2027) hoặc tối 14/01 ÂL (19/02/2027)'],
@@ -481,7 +481,7 @@ Nhân dịp đầu xuân năm mới Đinh Mùi 2027, chúng con thành tâm hàn
 Chúng con xin nguyện sống ngay thẳng, làm ăn chân chính, biết kính trọng người lớn tuổi và giữ gìn tình cảm gia đình. Cúi mong các Ngài chứng giám lòng thành, phù hộ cho gia đạo chúng con sức khỏe dồi dào, đi lại bình an và mọi việc hanh thông thuận lợi.
 
 Tín chủ con lễ bạc tâm thành, cúi xin chứng giám!`,
-      intro: 'Nằm ngay gần cửa khẩu quốc tế vùng biên cương xứ Lạng, Đền Mẫu Đồng Đăng (hay Đồng Đăng Linh Tự) nổi tiếng bởi kiến trúc độc đáo nằm sát núi đá tự nhiên và lễ hội đầu xuân tưng bừng vào **Mùng 10 tháng Giêng (Thứ Hai, 15/02/2027 DL)**.',
+      intro: 'Nằm ngay gần cửa khẩu quốc tế vùng biên cương xứ Lạng, Đền Mẫu Đồng Đăng (hay Đồng Đăng Linh Tự) nổi tiếng bởi kiến trúc độc đáo nằm sát núi đá tự nhiên và lễ hội đầu xuân tưng bừng vào <strong>Mùng 10 tháng Giêng (Thứ Hai, 15/02/2027 DL)</strong>.',
       history: 'Đền được xây dựng từ lâu đời và gắn liền với huyền tích cuộc gặp gỡ giữa Thánh Mẫu Liễu Hạnh và trạng nguyên Phùng Khắc Khoan sau chuyến đi sứ. Trong suốt nhiều thế kỷ, ngôi đền là điểm tựa tinh thần vững chắc của người dân các dân tộc vùng cao Lạng Sơn.',
       order: [
         ['Chính Điện (Tam Tòa Thánh Mẫu & Mẫu Liễu Hạnh)', 'Hoa tươi, ngũ quả sạch, trầu cau, nước lọc và bánh oản chay', 'Không đặt lễ mặn hay vàng mã cồng kềnh vào trong cung'],
@@ -577,7 +577,7 @@ Hôm nay chúng con thành tâm về giữa núi rừng xanh mát bản đền B
 Chúng con xin nguyện sống chan hòa với thiên nhiên, giữ tâm thiện lương, chăm chỉ lao động và chăm lo chu toàn cho gia đình. Cúi mong các Ngài chứng giám lòng thành, phù hộ cho gia đạo chúng con mạnh khỏe, bình an và cuộc sống hài hòa thuận lợi.
 
 Tín chủ con lễ bạc tâm thành, cúi xin chứng giám!`,
-      intro: 'Ẩn mình trên ngọn đồi cao rợp bóng cây cổ thụ tại xã Tân Thành (Hữu Lũng, Lạng Sơn), Đền Bắc Lệ mang vẻ đẹp thanh tịnh hiếm có của không gian **Nhạc Phủ** (rừng núi xanh mát).',
+      intro: 'Ẩn mình trên ngọn đồi cao rợp bóng cây cổ thụ tại xã Tân Thành (Hữu Lũng, Lạng Sơn), Đền Bắc Lệ mang vẻ đẹp thanh tịnh hiếm có của không gian <strong>Nhạc Phủ</strong> (rừng núi xanh mát).',
       history: 'Đền Bắc Lệ là một trong những ngôi đền cổ kính nhất vùng Đông Bắc phụng thờ Mẫu Thượng Ngàn — vị Mẫu biểu tượng cho sự sống rừng núi, cây cối và nguồn nước sạch — cùng Chầu Bé Bắc Lệ nổi tiếng gần xa bởi lòng từ bi chở che cho người dân.',
       order: [
         ['Ban Công Đồng & Thượng Điện (Mẫu Thượng Ngàn)', 'Hoa tươi, trái cây rừng theo mùa, chè xanh, nước tinh khiết', 'Hạn chế bao bì nhựa và tuyệt đối không xả rác ra khu vực đồi rừng'],
@@ -625,7 +625,7 @@ Nhân dịp đầu xuân năm mới Đinh Mùi 2027, chúng con thành tâm vư�
 Chúng con xin nguyện sống thiện lương, giữ gìn môi trường sông nước sạch đẹp và làm ăn chân chính. Cúi mong các Ngài chứng giám lòng thành, phù hộ cho gia đạo chúng con đi lại bình an, mưa thuận gió hòa, sức khỏe dồi dào và công việc thuận buồm xuôi gió.
 
 Tín chủ con lễ bạc tâm thành, cúi xin chứng giám!`,
-      intro: 'Nằm giữa khung cảnh núi non kỳ vĩ của lòng hồ thủy điện sông Đà, Đền Chúa Thác Bờ là một trong những tuyến hành hương đầu xuân thơ mộng nhất miền Bắc, đặc biệt sôi động từ ngày **Lễ Khai Hạ 07/01 ÂL (Thứ Sáu, 12/02/2027 DL)**.',
+      intro: 'Nằm giữa khung cảnh núi non kỳ vĩ của lòng hồ thủy điện sông Đà, Đền Chúa Thác Bờ là một trong những tuyến hành hương đầu xuân thơ mộng nhất miền Bắc, đặc biệt sôi động từ ngày <strong>Lễ Khai Hạ 07/01 ÂL (Thứ Sáu, 12/02/2027 DL)</strong>.',
       history: 'Đền phụng thờ hai người phụ nữ dân tộc Mường và Dao (Đinh Thị Vân và người con gái dân tộc Dao) đã có công giúp vua Lê Lợi vượt thác dữ sông Đà trong cuộc kháng chiến chống giặc Minh thế kỷ XV, sau được nhân dân suy tôn là vị thần hộ mệnh vùng sông nước Tây Bắc.',
       order: [
         ['Đền Chúa Thác Bờ (bờ trái Đà Bắc / bờ phải Cao Phong)', 'Hoa tươi, quả sạch, trà ấm và nước tinh khiết', 'Gọn nhẹ để dễ mang lên thuyền di chuyển qua lòng hồ'],
@@ -673,7 +673,7 @@ Nhân dịp đầu xuân / mùa hội Đền Cửa Ông năm Đinh Mùi 2027, ch
 Chúng con xin nguyện sống có trách nhiệm, giữ lòng yêu nước, lao động chân chính và chăm lo cho gia đình hòa thuận. Cúi mong các Ngài chứng giám lòng thành, phù hộ cho gia đạo chúng con sức khỏe dồi dào, bình an vững vàng và mọi công việc chính đáng đều hanh thông.
 
 Tín chủ con lễ bạc tâm thành, cúi xin chứng giám!`,
-      intro: 'Nằm trên ngọn đồi nhìn thẳng ra vịnh Bái Tử Long hùng vĩ, Đền Cửa Ông (TP. Cẩm Phả, Quảng Ninh) là một trong số ít di tích lịch sử – văn hóa quốc gia đặc biệt có đầy đủ ba khu **Đền Hạ – Đền Trung – Đền Thượng** quy tụ trọn vẹn cả hệ thống anh hùng nhà Trần và tín ngưỡng Thờ Mẫu.',
+      intro: 'Nằm trên ngọn đồi nhìn thẳng ra vịnh Bái Tử Long hùng vĩ, Đền Cửa Ông (TP. Cẩm Phả, Quảng Ninh) là một trong số ít di tích lịch sử – văn hóa quốc gia đặc biệt có đầy đủ ba khu <strong>Đền Hạ – Đền Trung – Đền Thượng</strong> quy tụ trọn vẹn cả hệ thống anh hùng nhà Trần và tín ngưỡng Thờ Mẫu.',
       history: 'Đền được lập để phụng thờ Hưng Nhượng Đại Vương Trần Quốc Tảng (con trai thứ ba của Hưng Đạo Đại Vương Trần Quốc Tuấn), người có công lớn trong cuộc kháng chiến chống quân Nguyên – Mông và trấn giữ vùng biên hải Đông Bắc. Quần thể mang đậm khí phách hào hùng của đất Việt.',
       order: [
         ['Đền Hạ & Đền Trung (phía chân và lưng đồi)', 'Hoa tươi, trái cây sạch, trà xanh và nước lọc gọn nhẹ', 'Kết hợp chiêm ngưỡng kiến trúc và không gian thờ Mẫu tại Đền Trung'],
