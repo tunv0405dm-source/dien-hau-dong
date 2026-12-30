@@ -206,7 +206,7 @@ ${dau(meta, DOM + tu, img, l, alt, ld)}
 <style>${CSS}</style>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="${rel(tu, U.home(l))}">Đạo Mẫu</a><div class="phai"><a href="${rel(tu, '/pl/')}?ngu=${l}">${en0(l, 'Play', 'Vui chơi', '游戏')}</a><a href="${rel(tu, U.about(l))}">${C.about}</a><a href="${rel(tu, U.home(l))}#gia">${C.tatca}</a><nav class="nut-ngu" aria-label="Language">${nutNgu(l, alt ? Object.fromEntries(LANGS.map(x => [x, alt[x] ? alt[x].replace(DOM, '') : U.home(x)])) : Object.fromEntries(LANGS.map(x => [x, U.home(x)])), tu)}</nav></div></div></header>
+<header><div class="wrap"><a class="logo" href="${rel(tu, U.home(l))}">Đạo Mẫu</a><div class="phai"><a href="${rel(tu, l === 'vi' ? '/vi/di-le-chung-xe/' : '/' + l + '/temple-carpool/')}">${en0(l, 'Carpool', 'Đi lễ chung xe', '拼车朝圣')}</a><a href="${rel(tu, '/pl/')}?ngu=${l}">${en0(l, 'Play', 'Vui chơi', '游戏')}</a><a href="${rel(tu, U.about(l))}">${C.about}</a><a href="${rel(tu, U.home(l))}#gia">${C.tatca}</a><nav class="nut-ngu" aria-label="Language">${nutNgu(l, alt ? Object.fromEntries(LANGS.map(x => [x, alt[x] ? alt[x].replace(DOM, '') : U.home(x)])) : Object.fromEntries(LANGS.map(x => [x, U.home(x)])), tu)}</nav></div></div></header>
 <main class="wrap">
 ${than}
 <p class="luu">${C.luuY}</p>
@@ -488,6 +488,7 @@ require('./web/xong-dat-2027')({ DOM, HL, ORG, THUC_THE, U, rel, esc, abs, ldTag
 require('./web/tra-sao-2027')({ DOM, HL, ORG, THUC_THE, U, rel, esc, abs, ldTag, trang, ghi, sitemap });
 require('./web/temples-near-me')({ DOM, HL, ORG, THUC_THE, U, rel, esc, abs, ldTag, trang, ghi, sitemap });
 require('./web/tao-van-khan-2027')({ DOM, HL, ORG, THUC_THE, U, rel, esc, abs, ldTag, trang, ghi, sitemap });
+require('./web/di-le-chung-xe')({ DOM, HL, ORG, THUC_THE, U, rel, esc, abs, ldTag, trang, ghi, sitemap });
 /* 4b. Web game /pl: trên tên miền này / chuyển sang /en/, nên phòng lễ của game gọi /cb (cb.html) thay cho gốc ../ (góp ý anh Tú 02/12) */
 for (const d of ['pl', 'lua']) { if (!fs.existsSync(path.join(R, d))) continue;
   for (const f of fs.readdirSync(path.join(R, d)).filter(f => /\.(js|html)$/.test(f))) { const p = d + '/' + f, s0 = doc(p), s1 = s0.replace(/(['"`])\.\.\/\?(game=1)/g, '$1../cb?$2').replace(/(['"`])\.\.\/index\.html\?(game=1)/g, '$1../cb?$2'); if (s1 !== s0) ghi(p, s1); } }
@@ -586,6 +587,7 @@ Website văn hóa song ngữ giới thiệu tín ngưỡng thờ Mẫu Tam phủ
 ${w.DM_NHOM.map(n => `## ${n.en} · ${n.vi}\n` + w.DM_GIA.filter(g => g.nhom === n.id).map(g => `- [${g.en} · ${g.vi}](${DOM}${U.gia('en', g)}): ${g.moEn} ([Tiếng Việt](${DOM}${U.gia('vi', g)}): ${g.moVi})`).join('\n')).join('\n\n')}
 
 ${LANGS.some(l => POSTS[l].length) ? '## Heritage articles · Bài viết di sản\n' + LANGS.flatMap(l => POSTS[l].map(p => `- [${p.title}](${DOM}${U.post(l, p.slug)}): ${p.description || ''}`)).join('\n') + '\n\n' : ''}## Interactive Tết 2027 Tools · Công cụ Tết Đinh Mùi 2027
+- [Temple Carpool · Đi lễ chung xe · 结伴拼车朝圣 (VI/EN/ZH)](${DOM}/vi/di-le-chung-xe/) · [EN](${DOM}/en/temple-carpool/) · [ZH](${DOM}/zh/temple-carpool/): Shared community carpool board powered by Supabase RLS/RPC (server-side Zalo privacy filter, no login required, single shared database across VI/EN/ZH).
 - [Trilingual Personalized Tết 2027 Prayer Generator (VI/EN/ZH)](${DOM}/vi/tao-van-khan-tet-2027/) · [EN](${DOM}/en/tet-2027-prayer-generator/) · [ZH](${DOM}/zh/tet-2027-prayer-generator/): Local-only pure-JS prayer generator for Kitchen Gods (30 Jan), Year-End 29th lunar day (05 Feb), New Year Eve, Day 1 (06 Feb), and Đạo Mẫu shrines, with font controls, night mode, checklist, and 1-tap copy.
 - [Đạo Mẫu Temples Near Me (GPS Finder, VI/EN/ZH)](${DOM}/en/temples-near-me/) · [VI](${DOM}/vi/den-phu-gan-day/) · [ZH](${DOM}/zh/temples-near-me/): Pure-JS GPS distance finder across 12 shrines in 6 cities (Hanoi, Ninh Binh, Nam Dinh, Hue, Da Nang, HCMC) with Google Maps, transit, etiquette, local food, where to stay, and half-day itineraries.
 - [2027 Destiny Star Calculator (Cửu Diệu, VI/EN/ZH)](${DOM}/vi/tra-sao-giai-han-2027/) · [EN](${DOM}/en/vietnamese-2027-destiny-star-calculator/) · [ZH](${DOM}/zh/vietnamese-2027-destiny-star-calculator/): Pure-JS calculator for 9 Cửu Diệu stars, lunar age, monthly dates, directions, candle counts, and calm cultural guidance.
