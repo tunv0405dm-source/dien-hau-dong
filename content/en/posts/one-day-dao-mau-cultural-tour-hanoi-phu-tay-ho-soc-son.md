@@ -1,4 +1,4 @@
-﻿---
+﻿﻿---
 title: 'One-Day Đạo Mẫu Cultural Tour in Hanoi: Phủ Tây Hồ & Sóc Sơn Heritage Itinerary (2027)'
 slug: one-day-dao-mau-cultural-tour-hanoi-phu-tay-ho-soc-son
 vi_slug: lich-trinh-du-lich-van-hoa-dao-mau-1-ngay-ha-noi-phu-tay-ho-soc-son
@@ -55,7 +55,7 @@ Hanoi winters (December–February) bring crisp, comfortable walking temperature
 | **13:45 – 15:00** | Explore the quiet **Hiền Ninh** heritage landscape; view the exterior corridor of the **Đạo Mẫu Museum** from outside if convenient. | Respect private gates and village quiet hours; never trespass past barriers. |
 | **15:00 – 16:30** | Return drive to central Hanoi (optional brief stop at Sóc Temple if you have extra energy). | Arrive back before peak 17:00 evening congestion. |
 
-Looking to extend beyond Hanoi on a 2–3 day journey to Nam Định or Thanh Hóa? Cross-check locations on our <a href="/en/map/">Interactive Map of 100 Đạo Mẫu Shrines</a>.
+Looking to extend beyond Hanoi on a 2–3 day journey to Nam Định or Thanh Hóa? Use our <a href="/en/temples-near-me/">Temples Near Me (GPS Finder &amp; Full Travel Guide)</a> for live distance, local food, and stays, or browse all locations on the <a href="/en/map/">Interactive Map of 100 Đạo Mẫu Shrines</a>.
 
 <figure><img src="/web/img/uploads/bai26-soc-son-museum.jpg" alt="Traditional northern Vietnamese timber heritage museum gallery with four-color silk robes" loading="lazy" decoding="async"><figcaption>A calm museum-style setting representing reclaimed northern Vietnamese timber architecture and four-color ceremonial silk textiles (AI-generated cultural illustration).</figcaption></figure>
 
@@ -122,3 +122,4 @@ The 12th lunar month of 2026 has only 29 days (no 30th lunar day). Lunar New Yea
 2. Việt Phủ Thành Chương official visitor information (Hiền Ninh Commune, Sóc Sơn, Hanoi — daily hours 09:00–17:00).
 3. Vietnamese domestic press updates (late 2026) confirming visitor status at the Đạo Mẫu Museum (Xuân Hinh) and municipal traffic/cashless parking plans at Phủ Tây Hồ for Tết 2027.
 4. Astronomical Lunar–Solar Calendar Bính Ngọ 2026 – Đinh Mùi 2027 (29-day 12th lunar month; Tết Day 1 = Saturday, February 6, 2027).
+
