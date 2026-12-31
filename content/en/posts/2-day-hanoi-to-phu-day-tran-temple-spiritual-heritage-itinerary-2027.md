@@ -102,7 +102,7 @@ Few stretches of countryside in the Red River Delta pack so much layered history
 <li><strong>Use the side gates:</strong> Traditional Vietnamese temples reserve the central archway for deities and ceremonial processions. Enter and exit quietly through the left or right side portals.</li>
 <li><strong>Dress modestly:</strong> Covered shoulders, trousers or skirts below the knee, and calm colors. Remove shoes before stepping onto raised sanctuary thresholds, and take off hats or sunglasses in front of altars.</li>
 <li><strong>Gentle incense &amp; offerings:</strong> Simple vegetarian offerings—fresh flowers, fruit, tea, or local cakes—are always more appropriate than heavy stacks of paper votives. If lighting incense, 1 to 3 sticks placed in the outdoor urn keeps historic lacquer interiors clean and breathable.</li>
-<li><strong>Observing Hầu Đồng rituals:</strong> Should you witness a living <a href="/en/what-is-hau-dong-ceremony-structure-art-myths-vietnam/">Hầu Đồng ceremonial performance</a> (with Chầu Văn live musicians), stand unobtrusively near the rear, silence your phone, never use flash, and treat it as a respected heritage liturgy—never as witchcraft or theatrical novelty.</li>
+<li><strong>Observing Hầu Đồng rituals:</strong> Should you witness a living <a href="/en/heritage/what-is-hau-dong-ceremony-structure-art-myths-vietnam/">Hầu Đồng ceremonial performance</a> (with Chầu Văn live musicians), stand unobtrusively near the rear, silence your phone, never use flash, and treat it as a respected heritage liturgy—never as witchcraft or theatrical novelty.</li>
 <li><strong>Optional prayer guide:</strong> If you wish to recite a respectful New Year prayer in Vietnamese or read its English cultural meaning, save a customized text locally using the <a href="/en/tet-2027-prayer-generator/">Tết 2027 Prayer Generator</a> (offline-friendly large text and night-screen modes).</li>
 </ul>
 
@@ -308,8 +308,8 @@ Few stretches of countryside in the Red River Delta pack so much layered history
 <h2>9. Further Reading Before You Go</h2>
 
 <ul>
-<li>Only have a single day? Pair this guide with our <a href="/en/1-day-hanoi-dao-mau-cultural-tour-phu-tay-ho-museum/">1-Day Hanoi Đạo Mẫu Cultural Tour (Phủ Tây Hồ &amp; Museum)</a>.</li>
-<li>Explore the deeper heritage context in <a href="/en/phu-day-temple-march-mother-goddess-festival/">Phủ Dầy Temple &amp; the March Mother Goddess Festival</a> and <a href="/en/saint-tran-hung-dao-and-the-tran-dynasty-cult/">Saint Trần Hưng Đạo &amp; the Trần Dynasty Cult</a>.</li>
+<li>Only have a single day? Pair this guide with our <a href="/en/heritage/one-day-dao-mau-cultural-tour-hanoi-phu-tay-ho-soc-son/">1-Day Hanoi Đạo Mẫu Cultural Tour (Phủ Tây Hồ &amp; Museum)</a>.</li>
+<li>Explore the deeper heritage context in <a href="/en/heritage/phu-day-temple-march-mother-goddess-festival-vietnam/">Phủ Dầy Temple &amp; the March Mother Goddess Festival</a> and <a href="/en/heritage/saint-tran-hung-dao-tran-dynasty-temple-cult-vietnam/">Saint Trần Hưng Đạo &amp; the Trần Dynasty Cult</a>.</li>
 </ul>
 
 <h2>10. References</h2>

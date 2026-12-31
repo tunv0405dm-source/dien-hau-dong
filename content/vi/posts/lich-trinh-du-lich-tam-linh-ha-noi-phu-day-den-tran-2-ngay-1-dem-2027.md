@@ -104,7 +104,7 @@ Trong đời sống tâm linh miền Bắc, ít có tuyến đường nào chỉ
 <li><strong>Trang phục nhã nhặn:</strong> Áo có tay, quần dài hoặc váy qua đầu gối, màu trung tính (trắng, be, nâu, xanh đậm, đỏ trầm). Bỏ giày dép ngay ngắn trước khi bước lên bậc điện chính; tránh mang mũ nón, kính râm khi đứng trước ban thờ.</li>
 <li><strong>Thứ tự dâng lễ:</strong> Đặt lễ lên ban <strong>Công Đồng</strong> (ban chính) trước khi thắp hương (chỉ nên thắp 1 hoặc 3 nén hương vòng ngoài để giữ không khí trong lành trong điện gỗ cổ), sau đó lần lượt lễ các ban bên, cung cấm (đứng ngoài chiêm bái), động Sơn Trang, ban Trần Triều và cuối cùng mới lễ Tứ Phủ cô cậu hoặc lăng mộ.</li>
 <li><strong>Chuẩn bị lời khấn ngắn gọn, đúng nghi thức:</strong> Trước khi lên đường, bạn có thể soạn và lưu sẵn bài khấn chuẩn vào điện thoại bằng công cụ <a href="/vi/tao-van-khan-tet-2027/">Tạo văn khấn Tết 2027</a> (hỗ trợ cả chế độ chữ lớn và nền tối khi đứng trong sân đền thiếu sáng).</li>
-<li><strong>Hiểu đúng về hầu đồng và tiền giọt dầu:</strong> Khi tình cờ bắt gặp một vấn <a href="/vi/dien-xuong-hau-dong-va-chau-van/">Hầu Đồng</a> đang diễn ra, hãy đứng quan sát phía sau, giữ yên lặng, tắt đèn flash nếu được phép chụp và không chen vào khu vực cung văn hay chiếu hầu. Với tiền công đức, nên bỏ trực tiếp vào <strong>hòm công đức có niêm phong</strong> của Ban quản lý di tích thay vì gài tiền lẻ lên tay tượng, mũ áo hay đĩa quả.</li>
+<li><strong>Hiểu đúng về hầu đồng và tiền giọt dầu:</strong> Khi tình cờ bắt gặp một vấn <a href="/vi/di-san/dien-xuong-hau-dong-va-chau-van/">Hầu Đồng</a> đang diễn ra, hãy đứng quan sát phía sau, giữ yên lặng, tắt đèn flash nếu được phép chụp và không chen vào khu vực cung văn hay chiếu hầu. Với tiền công đức, nên bỏ trực tiếp vào <strong>hòm công đức có niêm phong</strong> của Ban quản lý di tích thay vì gài tiền lẻ lên tay tượng, mũ áo hay đĩa quả.</li>
 </ul>
 
 <h3>5 mẹo thực tế tránh bị chặt chém quanh Phủ Dầy và Đền Trần</h3>
@@ -309,7 +309,7 @@ Trong đời sống tâm linh miền Bắc, ít có tuyến đường nào chỉ
 <ul>
 <li><strong>Giao Thừa &amp; Mồng 1 Tết Đinh Mùi:</strong> Tháng Chạp năm Bính Ngọ 2026 là tháng thiếu (29 ngày, không có 30 Tết). Đêm Giao Thừa rơi vào tối <strong>Thứ Sáu, 05/02/2027</strong>; Mồng 1 Tết là <strong>Thứ Bảy, 06/02/2027</strong>.</li>
 <li><strong>Lễ Khai Ấn Đền Trần (14–15 tháng Giêng âm lịch):</strong> Đêm <strong>19/02 rạng sáng 20/02/2027</strong>. Dịp này rất đông, phù hợp nếu bạn đi nhóm quen địa hình và đặt phòng trước nhiều tuần.</li>
-<li><strong>Hội Phủ Dầy (Tháng Ba âm lịch):</strong> Chính tiệc từ ngày mồng 1 đến mồng 10 tháng Ba âm lịch (khoảng <strong>07/04 – 16/04/2027</strong> dương lịch), nổi bật với nghi lễ rước mẫu thỉnh kinh, kéo chữ Hoa Trượng Hội và các vấn Hầu Đồng nghệ thuật. Xem thêm bài chuyên sâu về <a href="/vi/phu-day-le-hoi-thang-ba-tiec-mau/">Phủ Dầy &amp; Lễ hội Tháng Ba Tiệc Mẫu</a>.</li>
+<li><strong>Hội Phủ Dầy (Tháng Ba âm lịch):</strong> Chính tiệc từ ngày mồng 1 đến mồng 10 tháng Ba âm lịch (khoảng <strong>07/04 – 16/04/2027</strong> dương lịch), nổi bật với nghi lễ rước mẫu thỉnh kinh, kéo chữ Hoa Trượng Hội và các vấn Hầu Đồng nghệ thuật. Xem thêm bài chuyên sâu về <a href="/vi/di-san/phu-day-nam-dinh-le-hoi-den-phu-thang-ba-tiec-mau/">Phủ Dầy &amp; Lễ hội Tháng Ba Tiệc Mẫu</a>.</li>
 </ul>
 
 <h2>9. Tự trải nghiệm &amp; chuẩn bị sâu hơn trước khi lên đường</h2>
@@ -318,8 +318,8 @@ Trong đời sống tâm linh miền Bắc, ít có tuyến đường nào chỉ
 
 <ul>
 <li><a href="/hv/">Thực hành từng bước giá hầu trước camera tại Học viện Đạo Mẫu</a> — trải nghiệm không gian học tập miễn phí chạy cục bộ trên trình duyệt, không lưu hình ảnh, giúp bạn hiểu rõ từng động tác lễ nghi căn bản của Tam Tòa Thánh Mẫu và Quan Lớn Đệ Nhất.</li>
-<li>Đọc thêm về <a href="/vi/dao-mau-va-tu-phu/">hệ thống Tín ngưỡng Thờ Mẫu Tam Phủ – Tứ Phủ</a> và <a href="/vi/duc-thanh-tran-hung-dao-va-tin-nguong-nha-tran/">Đức Thánh Trần Hưng Đạo &amp; Tín ngưỡng Nhà Trần</a> để phân biệt rõ hai dòng di sản trước khi bước vào điện thờ.</li>
-<li>Khám phá thêm tuyến 1 ngày trong nội thành tại bài <a href="/vi/tour-van-hoa-dao-mau-1-ngay-ha-noi-phu-tay-ho-bao-tang/">Lịch trình tour văn hóa Đạo Mẫu 1 ngày tại Hà Nội</a> nếu bạn chỉ có cuối tuần ngắn.</li>
+<li>Đọc thêm về <a href="/vi/di-san/dao-mau-va-tu-phu/">hệ thống Tín ngưỡng Thờ Mẫu Tam Phủ – Tứ Phủ</a> và <a href="/vi/di-san/duc-thanh-tran-hung-dao-den-phu-tin-nguong-nha-tran-dao-mau/">Đức Thánh Trần Hưng Đạo &amp; Tín ngưỡng Nhà Trần</a> để phân biệt rõ hai dòng di sản trước khi bước vào điện thờ.</li>
+<li>Khám phá thêm tuyến 1 ngày trong nội thành tại bài <a href="/vi/van-khan/van-khan-phu-day-nam-dinh-2027/">Văn khấn Phủ Dầy Nam Định chuẩn nghi thức 2027</a> để lưu sẵn khi hành hương.</li>
 </ul>
 
 <h2>10. Tài liệu tham khảo</h2>

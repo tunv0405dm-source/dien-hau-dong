@@ -98,7 +98,7 @@ faq:
 <li><strong>走侧门，留正门：</strong>传统庙宇正中大门通常专供神明与重大巡游仪式使用，游客请从左右两侧偏门轻步出入。</li>
 <li><strong>得体着装：</strong>上衣有袖、下装过膝、色系素雅；入木构正殿前脱鞋整齐摆放，参拜时摘帽与墨镜。</li>
 <li><strong>素雅供品与适量焚香：</strong>鲜花、鲜果、清茶与素点最为得体。若上香，在室外香炉点1至3柱即可，有助于保护古老漆木建筑。</li>
-<li><strong>理性观摩候童（Hầu Đồng）仪式：</strong>若偶遇<a href="/zh/what-is-hau-dong-ceremony-structure-art-myths-vietnam/">候童演艺与文歌乐队</a>现场，请退至后方安静观赏、关闭闪光灯，以非遗文化礼俗态度尊重现场，切勿将其误解为怪力乱神。</li>
+<li><strong>理性观摩候童（Hầu Đồng）仪式：</strong>若偶遇<a href="/zh/heritage/what-is-hau-dong-ceremony-structure-art-myths-vietnam/">候童演艺与文歌乐队</a>现场，请退至后方安静观赏、关闭闪光灯，以非遗文化礼俗态度尊重现场，切勿将其误解为怪力乱神。</li>
 <li><strong>祈文参考：</strong>如需了解春节祈福文本与2027丁未年习俗结构，可使用<a href="/zh/tet-2027-prayer-generator/">2027春节祈文生成器</a>离线保存大字版参考。</li>
 </ul>
 
@@ -250,8 +250,8 @@ faq:
 <h2>7. 延伸阅读</h2>
 
 <ul>
-<li>时间只有一天？可查看<a href="/zh/1-day-hanoi-dao-mau-cultural-tour-phu-tay-ho-museum/">河内1日道母文化深度游（西湖府与博物馆）</a>。</li>
-<li>深入了解背景：<a href="/zh/phu-day-temple-march-mother-goddess-festival/">府厚庙宇与农历三月圣母庙会</a>及<a href="/zh/saint-tran-hung-dao-and-the-tran-dynasty-cult/">陈兴道与陈朝信仰</a>。</li>
+<li>时间只有一天？可查看<a href="/zh/heritage/one-day-dao-mau-cultural-tour-hanoi-phu-tay-ho-soc-son/">河内1日道母文化深度游（西湖府与博物馆）</a>。</li>
+<li>深入了解背景：<a href="/zh/heritage/phu-day-temple-march-mother-goddess-festival-vietnam/">府厚庙宇与农历三月圣母庙会</a>及<a href="/zh/heritage/saint-tran-hung-dao-tran-dynasty-temple-cult-vietnam/">陈兴道与陈朝信仰</a>。</li>
 </ul>
 
 <h2>8. 参考资料</h2>
