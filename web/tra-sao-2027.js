@@ -222,7 +222,7 @@ module.exports = function buildTraSao2027({ DOM, HL, ORG, THUC_THE, U, rel, esc,
 .ts-top{display:flex;justify-content:flex-end;gap:6px;margin-bottom:8px}
 .ts-lang{padding:4px 10px;border-radius:999px;border:1px solid rgba(230,181,82,.35);color:#f6dc96;text-decoration:none;font-size:.85rem;font-weight:700}
 .ts-lang.is-active,.ts-lang:hover{background:#e6b552;color:#281106;border-color:#e6b552}
-.ts-hero h1{margin:0 0 10px;color:#f6dc96;font:700 clamp(1.42rem,3.4vw,2rem)/1.28 Georgia,serif}
+.ts-hero h1{margin:0 0 10px;color:#f6dc96;font:700 clamp(1.42rem,3.4vw,2rem)/1.28 var(--serif,'Noto Serif','Be Vietnam Pro',serif)}
 .ts-hero p{margin:0;color:#eadccd;line-height:1.65;font-size:.97rem}
 .ts-card{background:rgba(36,16,16,.9);border:1px solid rgba(230,181,82,.28);border-radius:16px;padding:18px;margin-bottom:18px}
 .ts-form{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end}
@@ -238,7 +238,7 @@ module.exports = function buildTraSao2027({ DOM, HL, ORG, THUC_THE, U, rel, esc,
 .ts-good{background:rgba(66,184,131,.2);color:#a7f3d0}
 .ts-neutral{background:rgba(230,181,82,.18);color:#f6dc96}
 .ts-caution{background:rgba(239,68,68,.2);color:#fecaca}
-.ts-prayer{background:#120606;border:1px solid rgba(230,181,82,.3);border-radius:12px;padding:14px 16px;white-space:pre-wrap;line-height:1.72;font-family:Georgia,serif;color:#f7ebd6}
+.ts-prayer{background:#120606;border:1px solid rgba(230,181,82,.3);border-radius:12px;padding:14px 16px;white-space:pre-wrap;line-height:1.72;font-family:var(--serif,'Noto Serif','Be Vietnam Pro',serif);color:#f7ebd6}
 .ts-tbl-wrap{overflow-x:auto}
 .ts-tbl{width:100%;border-collapse:collapse;font-size:.9rem}
 .ts-tbl th,.ts-tbl td{padding:9px 10px;border-bottom:1px solid rgba(230,181,82,.18);text-align:left;white-space:nowrap}
@@ -274,7 +274,7 @@ module.exports = function buildTraSao2027({ DOM, HL, ORG, THUC_THE, U, rel, esc,
   <section class="ts-card" id="tsResult"></section>
 
   <section class="ts-card">
-    <h2 style="margin:0 0 10px;color:#f6dc96;font:700 1.2rem/1.3 Georgia,serif">${esc(t.tblTitle)}</h2>
+    <h2 style="margin:0 0 10px;color:#f6dc96;font:700 1.2rem/1.3 var(--serif,'Noto Serif','Be Vietnam Pro',serif)">${esc(t.tblTitle)}</h2>
     <div class="ts-tbl-wrap">
       <table class="ts-tbl">
         <thead><tr><th>${esc(t.cStar)}</th><th>${esc(t.cLevel)}</th><th>${esc(t.cDay)}</th><th>${esc(t.cDir)}</th><th>${esc(t.cCandle)}</th><th>${esc(t.cColor)}</th></tr></thead>
@@ -288,7 +288,7 @@ module.exports = function buildTraSao2027({ DOM, HL, ORG, THUC_THE, U, rel, esc,
   </section>
 
   <section class="ts-card">
-    <h2 style="margin:0 0 10px;color:#f6dc96;font:700 1.2rem/1.3 Georgia,serif">${esc(t.faqTitle)}</h2>
+    <h2 style="margin:0 0 10px;color:#f6dc96;font:700 1.2rem/1.3 var(--serif,'Noto Serif','Be Vietnam Pro',serif)">${esc(t.faqTitle)}</h2>
     ${faqHtml}
   </section>
 </div>

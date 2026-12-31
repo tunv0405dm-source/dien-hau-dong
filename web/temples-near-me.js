@@ -733,7 +733,7 @@ module.exports = function buildTemplesNearMe({ DOM, HL, ORG, THUC_THE, U, rel, e
 .tnm-top{display:flex;justify-content:flex-end;gap:6px;margin-bottom:8px}
 .tnm-lang{padding:4px 10px;border-radius:999px;border:1px solid rgba(230,181,82,.35);color:#f6dc96;text-decoration:none;font-size:.85rem;font-weight:700}
 .tnm-lang.is-active,.tnm-lang:hover{background:#e6b552;color:#281106;border-color:#e6b552}
-.tnm-hero h1{margin:0 0 10px;color:#f6dc96;font:700 clamp(1.48rem,3.6vw,2.1rem)/1.25 Georgia,serif}
+.tnm-hero h1{margin:0 0 10px;color:#f6dc96;font:700 clamp(1.48rem,3.6vw,2.1rem)/1.25 var(--serif,'Noto Serif','Be Vietnam Pro',serif)}
 .tnm-hero p{margin:0 0 16px;color:#eadccd;line-height:1.65;font-size:.98rem}
 .tnm-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
 .tnm-gps-btn{padding:11px 18px;border-radius:10px;border:0;background:#e6b552;color:#281106;font-weight:700;font-size:.95rem;cursor:pointer;white-space:nowrap}
@@ -745,7 +745,7 @@ module.exports = function buildTemplesNearMe({ DOM, HL, ORG, THUC_THE, U, rel, e
 .tnm-list{display:flex;flex-direction:column;gap:16px}
 .tnm-card{background:rgba(36,16,16,.9);border:1px solid rgba(230,181,82,.28);border-radius:16px;padding:18px}
 .tnm-card-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid rgba(230,181,82,.2)}
-.tnm-card-head h2{margin:6px 0 4px;color:#f6dc96;font:700 1.22rem/1.3 Georgia,serif}
+.tnm-card-head h2{margin:6px 0 4px;color:#f6dc96;font:700 1.22rem/1.3 var(--serif,'Noto Serif','Be Vietnam Pro',serif)}
 .tnm-addr{margin:0;color:#d6c6b6;font-size:.9rem}
 .tnm-city-pill{display:inline-block;padding:3px 9px;border-radius:999px;background:rgba(230,181,82,.18);border:1px solid rgba(230,181,82,.4);color:#f6dc96;font-size:.78rem;font-weight:700}
 .tnm-dist{display:inline-block;margin-left:6px;padding:3px 9px;border-radius:999px;background:rgba(66,184,131,.2);border:1px solid rgba(66,184,131,.55);color:#a7f3d0;font-size:.78rem;font-weight:700}
@@ -758,10 +758,10 @@ module.exports = function buildTemplesNearMe({ DOM, HL, ORG, THUC_THE, U, rel, e
 .tnm-layer p{margin:0 0 5px;color:#eadccd;font-size:.9rem;line-height:1.58}
 .tnm-layer p:last-child{margin-bottom:0}
 .tnm-links{background:rgba(36,16,16,.88);border:1px solid rgba(230,181,82,.3);border-radius:16px;padding:18px;margin-top:22px}
-.tnm-links h2{margin:0 0 10px;color:#f6dc96;font:700 1.2rem/1.3 Georgia,serif}
+.tnm-links h2{margin:0 0 10px;color:#f6dc96;font:700 1.2rem/1.3 var(--serif,'Noto Serif','Be Vietnam Pro',serif)}
 .tnm-cta-row{display:flex;flex-wrap:wrap;gap:10px}
 .tnm-faq-box{margin-top:22px}
-.tnm-faq-box h2{margin:0 0 10px;color:#f6dc96;font:700 1.22rem/1.3 Georgia,serif}
+.tnm-faq-box h2{margin:0 0 10px;color:#f6dc96;font:700 1.22rem/1.3 var(--serif,'Noto Serif','Be Vietnam Pro',serif)}
 .tnm-faq{background:rgba(36,16,16,.86);border:1px solid rgba(230,181,82,.24);border-radius:12px;padding:12px 14px;margin-bottom:10px}
 .tnm-faq summary{cursor:pointer;font-weight:700;color:#f6dc96;line-height:1.4}
 .tnm-faq p{margin:8px 0 0;color:#eadccd;line-height:1.6;font-size:.93rem}

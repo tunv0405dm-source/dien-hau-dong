@@ -271,7 +271,7 @@ module.exports = function buildDiLeChungXe({ DOM, HL, ORG, THUC_THE, U, rel, esc
 .cp-lang{padding:5px 11px;border-radius:999px;border:1px solid rgba(230,181,82,.4);color:#f6dc96;text-decoration:none;font-size:.86rem;font-weight:700}
 .cp-lang.is-active,.cp-lang:hover{background:#e6b552;color:#281106;border-color:#e6b552}
 .cp-hero{background:linear-gradient(145deg,rgba(128,24,24,.9),rgba(36,16,16,.96));border:1px solid rgba(230,181,82,.45);border-radius:18px;padding:20px 18px;margin-bottom:16px}
-.cp-hero h1{margin:0 0 6px;color:#f6dc96;font:700 clamp(1.65rem,4.5vw,2.2rem)/1.2 Georgia,serif}
+.cp-hero h1{margin:0 0 6px;color:#f6dc96;font:700 clamp(1.65rem,4.5vw,2.2rem)/1.2 var(--serif,'Noto Serif','Be Vietnam Pro',serif)}
 .cp-hero p{margin:0;color:#eadccd;font-size:1.05rem;line-height:1.5}
 .cp-search{width:100%;padding:14px 16px;border-radius:14px;border:1px solid rgba(230,181,82,.5);background:#1b0b0a;color:#fff;font-size:1.08rem;margin:14px 0 10px;box-sizing:border-box}
 .cp-filters{display:flex;gap:8px;flex-wrap:wrap}
@@ -280,7 +280,7 @@ module.exports = function buildDiLeChungXe({ DOM, HL, ORG, THUC_THE, U, rel, esc
 .cp-list{display:flex;flex-direction:column;gap:14px;margin-top:14px}
 .cp-card{background:#241010;border:1px solid rgba(230,181,82,.35);border-radius:18px;padding:18px;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}
 @media(max-width:560px){.cp-card{grid-template-columns:1fr}}
-.cp-dest{margin:0 0 6px;color:#f6dc96;font:700 1.38rem/1.25 Georgia,serif}
+.cp-dest{margin:0 0 6px;color:#f6dc96;font:700 1.38rem/1.25 var(--serif,'Noto Serif','Be Vietnam Pro',serif)}
 .cp-meta{margin:0 0 4px;font-size:1.05rem;color:#f2e6d8}
 .cp-cost{margin:6px 0 0;font-size:1.05rem;font-weight:700;color:#a7f3d0}
 .cp-side{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:128px}
@@ -300,7 +300,7 @@ module.exports = function buildDiLeChungXe({ DOM, HL, ORG, THUC_THE, U, rel, esc
 .cp-modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:80;display:flex;align-items:center;justify-content:center;padding:14px}
 .cp-modal-bg[hidden]{display:none}
 .cp-modal{width:100%;max-width:480px;max-height:92vh;overflow-y:auto;background:#241010;border:1px solid #e6b552;border-radius:18px;padding:20px;color:#f6ecdf}
-.cp-modal h2{margin:0 0 12px;color:#f6dc96;font:700 1.35rem Georgia,serif}
+.cp-modal h2{margin:0 0 12px;color:#f6dc96;font:700 1.35rem var(--serif,'Noto Serif','Be Vietnam Pro',serif)}
 .cp-field{margin-bottom:11px}
 .cp-field label{display:block;font-size:.96rem;font-weight:700;color:#f6dc96;margin-bottom:4px}
 .cp-field input{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid rgba(230,181,82,.45);background:#160807;color:#fff;font-size:1.02rem}
@@ -336,7 +336,7 @@ module.exports = function buildDiLeChungXe({ DOM, HL, ORG, THUC_THE, U, rel, esc
   <section class="cp-list" id="cpList"><div class="cp-empty">${esc(t.loading)}</div></section>
 
   <section class="cp-faq-box">
-    <h2 style="color:#f6dc96;font:700 1.25rem Georgia,serif;margin:0 0 10px">${esc(t.faqTitle)}</h2>
+    <h2 style="color:#f6dc96;font:700 1.25rem var(--serif,'Noto Serif','Be Vietnam Pro',serif);margin:0 0 10px">${esc(t.faqTitle)}</h2>
     ${faqHtml}
   </section>
 </div>
