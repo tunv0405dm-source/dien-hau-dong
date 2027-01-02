@@ -590,6 +590,7 @@ module.exports = function buildTaoVanKhan2027({ DOM, HL, ORG, THUC_THE, U, rel, 
       <button type="button" class="vkg-btn-sub" id="vkgFontUp" aria-label="Increase font size">${esc(t.fontUp)}</button>
       <button type="button" class="vkg-btn-sub" id="vkgModeBtn">${esc(t.dayBtn)}</button>
       <button type="button" class="vkg-btn" id="vkgCopyBtn">${esc(t.copyBtn)}</button>
+      <button type="button" class="vkg-btn" id="vkgCardBtn" style="background:linear-gradient(135deg,#f6dc96,#d49a2a)">${esc(l === 'vi' ? 'Tải ảnh lá sớ Tết 2027 (PNG)' : (l === 'en' ? 'Download 2027 Prayer Card (PNG)' : '下载2027祈愿卡片 (PNG)'))}</button>
       <button type="button" class="vkg-btn-sub" id="vkgShareBtn">${esc(t.shareBtn)}</button>
       <span class="vkg-toast" id="vkgToast" role="status" aria-live="polite"></span>
     </div>
@@ -791,6 +792,57 @@ module.exports = function buildTaoVanKhan2027({ DOM, HL, ORG, THUC_THE, U, rel, 
   });
   modeBtn.addEventListener('click', function () { state.dayMode = !state.dayMode; render(); });
   document.getElementById('vkgCopyBtn').addEventListener('click', function () { copyTxt(paper.textContent, D.copiedMsg); });
+  document.getElementById('vkgCardBtn').addEventListener('click', function () {
+    var info = getInfo();
+    var occ = D.occasions.find(function (o) { return o.id === state.occ; }) || D.occasions[0];
+    var cv = document.createElement('canvas');
+    cv.width = 1080; cv.height = 1350;
+    var ctx = cv.getContext('2d');
+    var bg = ctx.createLinearGradient(0, 0, 1080, 1350);
+    bg.addColorStop(0, '#5a1111'); bg.addColorStop(0.5, '#2b0909'); bg.addColorStop(1, '#140505');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 1080, 1350);
+    ctx.strokeStyle = 'rgba(230,181,82,0.85)'; ctx.lineWidth = 6; ctx.strokeRect(36, 36, 1008, 1278);
+    ctx.strokeStyle = 'rgba(230,181,82,0.38)'; ctx.lineWidth = 2; ctx.strokeRect(52, 52, 976, 1246);
+    var serifFont = D.lang === 'zh' ? "'Noto Serif SC','Songti SC',serif" : "'Noto Serif','Be Vietnam Pro',serif";
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#e6b552'; ctx.font = '700 28px ' + serifFont;
+    ctx.fillText(D.lang === 'vi' ? 'LÁ SỚ TẾT ĐINH MÙI 2027' : (D.lang === 'en' ? 'LUNAR NEW YEAR 2027 PRAYER CARD' : '2027丁未年新春祈愿卡'), 540, 120);
+    ctx.fillStyle = '#fff5e0'; ctx.font = '700 44px ' + serifFont;
+    ctx.fillText(occ.label, 540, 190);
+    ctx.fillStyle = '#f6dc96'; ctx.font = '600 26px ' + serifFont;
+    ctx.fillText(info.name + ' · ' + info.year + ' (' + info.age + ')', 540, 245);
+    ctx.beginPath(); ctx.moveTo(220, 282); ctx.lineTo(860, 282); ctx.strokeStyle = 'rgba(230,181,82,0.5)'; ctx.lineWidth = 2; ctx.stroke();
+    ctx.textAlign = 'left'; ctx.fillStyle = '#f6ecdf'; ctx.font = '400 25px ' + serifFont;
+    var maxW = 900, lineH = 40, x0 = 90, y = 335, maxY = 1170;
+    var paras = (paper.textContent || '').split(/\\n/);
+    for (var pi = 0; pi < paras.length && y < maxY; pi++) {
+      var p = paras[pi].trim();
+      if (!p) { y += 18; continue; }
+      var words = D.lang === 'zh' ? p.split('') : p.split(' ');
+      var line = '';
+      for (var wi = 0; wi < words.length; wi++) {
+        var sep = (D.lang === 'zh' || !line) ? '' : ' ';
+        var test = line + sep + words[wi];
+        if (ctx.measureText(test).width > maxW && line) {
+          ctx.fillText(line, x0, y); y += lineH; line = words[wi];
+          if (y >= maxY) break;
+        } else { line = test; }
+      }
+      if (line && y < maxY) { ctx.fillText(line, x0, y); y += lineH; }
+    }
+    ctx.textAlign = 'center';
+    ctx.fillStyle = 'rgba(246,220,150,0.85)'; ctx.font = '600 24px ' + serifFont;
+    ctx.fillText(D.lang === 'vi' ? 'Kính mà không mê — Tin mà vẫn tự chủ' : (D.lang === 'en' ? 'Respect without superstition · Living Heritage' : '敬而不迷 · 信而自主'), 540, 1230);
+    ctx.fillStyle = 'rgba(230,181,82,0.72)'; ctx.font = '600 22px system-ui,sans-serif';
+    ctx.fillText('daomau.adela.com.vn', 540, 1272);
+    try {
+      var a = document.createElement('a');
+      a.download = 'la-so-tet-2027-' + occ.id + '.png';
+      a.href = cv.toDataURL('image/png');
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      showToast(D.lang === 'vi' ? 'Đã tải ảnh lá sớ Tết 2027 (PNG)!' : (D.lang === 'en' ? 'Downloaded 2027 prayer card PNG!' : '已下载祈愿卡片 PNG！'));
+    } catch (e) { showToast('PNG export error'); }
+  });
   document.getElementById('vkgShareBtn').addEventListener('click', function () {
     var shareUrl = window.location.origin + window.location.pathname + '?dip=' + encodeURIComponent(state.occ);
     if (navigator.share) {

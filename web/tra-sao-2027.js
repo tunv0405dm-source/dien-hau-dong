@@ -325,8 +325,10 @@ module.exports = function buildTraSao2027({ DOM, HL, ORG, THUC_THE, U, rel, esc,
       '</div>' +
       '<h3 style="margin:12px 0 6px;color:#f6dc96;font-size:1.05rem">' + D.ui.prayerTitle + '</h3>' +
       '<div class="ts-prayer" id="tsTxt">' + prayer.replace(/</g, '&lt;') + '</div>' +
-      '<div style="margin-top:10px;display:flex;gap:10px;align-items:center">' +
+      '<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center">' +
         '<button type="button" class="ts-btn" id="tsCopy">' + D.ui.copyBtn + '</button>' +
+        '<button type="button" class="ts-btn" id="tsCard" style="background:linear-gradient(135deg,#f6dc96,#d49a2a)">' + (D.lang === 'vi' ? 'Tải ảnh thẻ sao 2027 (PNG)' : (D.lang === 'en' ? 'Download 2027 Star Card (PNG)' : '下载2027星宿卡 (PNG)')) + '</button>' +
+        '<button type="button" class="ts-btn" id="tsShare" style="background:transparent;color:#f6dc96;border:1px solid rgba(230,181,82,.55)">' + (D.lang === 'vi' ? 'Sao chép link chia sẻ' : (D.lang === 'en' ? 'Copy Share Link' : '复制分享链接')) + '</button>' +
         '<span id="tsToast" style="color:#a7f3d0;font-size:.9rem"></span>' +
       '</div>';
     document.getElementById('tsCopy').onclick = function () {
@@ -334,6 +336,65 @@ module.exports = function buildTraSao2027({ DOM, HL, ORG, THUC_THE, U, rel, esc,
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(prayer).then(function () { tEl.textContent = D.ui.copiedMsg; });
       }
+    };
+    document.getElementById('tsShare').onclick = function () {
+      var tEl = document.getElementById('tsToast');
+      var shareUrl = window.location.origin + window.location.pathname + '?nam=' + d.year + '&gt=' + d.gt;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(function () {
+          tEl.textContent = D.lang === 'vi' ? 'Đã sao chép link chia sẻ!' : (D.lang === 'en' ? 'Share link copied!' : '已复制分享链接！');
+        });
+      }
+    };
+    document.getElementById('tsCard').onclick = function () {
+      var tEl = document.getElementById('tsToast');
+      var cv = document.createElement('canvas');
+      cv.width = 1080; cv.height = 1350;
+      var ctx = cv.getContext('2d');
+      var bg = ctx.createLinearGradient(0, 0, 1080, 1350);
+      bg.addColorStop(0, '#5a1111'); bg.addColorStop(0.5, '#2b0909'); bg.addColorStop(1, '#140505');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, 1080, 1350);
+      ctx.strokeStyle = 'rgba(230,181,82,0.85)'; ctx.lineWidth = 6; ctx.strokeRect(36, 36, 1008, 1278);
+      ctx.strokeStyle = 'rgba(230,181,82,0.38)'; ctx.lineWidth = 2; ctx.strokeRect(52, 52, 976, 1246);
+      var serifFont = D.lang === 'zh' ? "'Noto Serif SC','Songti SC',serif" : "'Noto Serif','Be Vietnam Pro',serif";
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#e6b552'; ctx.font = '700 30px ' + serifFont;
+      ctx.fillText(D.lang === 'vi' ? 'THẺ TRA SAO CHIẾU MỆNH 2027' : (D.lang === 'en' ? '2027 DESTINY STAR CARD' : '2027丁未年星宿卡'), 540, 150);
+      ctx.fillStyle = '#fff5e0'; ctx.font = '700 66px ' + serifFont;
+      ctx.fillText(name, 540, 290);
+      ctx.fillStyle = '#f6dc96'; ctx.font = '600 32px ' + serifFont;
+      ctx.fillText((D.lang === 'vi' ? 'Tuổi mụ: ' : (D.lang === 'en' ? 'Lunar age: ' : '虚岁：')) + d.age + ' (' + d.year + ') · ' + D.ui[s.level], 540, 365);
+      ctx.fillStyle = 'rgba(255,245,224,0.08)'; ctx.fillRect(110, 440, 860, 260);
+      ctx.strokeStyle = 'rgba(230,181,82,0.4)'; ctx.lineWidth = 2; ctx.strokeRect(110, 440, 860, 260);
+      ctx.fillStyle = '#f6dc96'; ctx.font = '600 30px ' + serifFont;
+      ctx.fillText(D.ui.kpiDay + ': ' + s.day + ' ' + D.ui.lunarSuffix + ' · ' + dir, 540, 540);
+      ctx.fillText(D.ui.kpiCandle + ': ' + s.candles + ' ' + D.ui.candlesWord + ' · ' + col, 540, 620);
+      ctx.fillStyle = '#f6ecdf'; ctx.font = '400 28px ' + serifFont;
+      var lines = prayer.split(/\\n/);
+      var y = 790;
+      for (var li = 0; li < lines.length && y < 1140; li++) {
+        var seg = lines[li].trim(); if (!seg) { y += 16; continue; }
+        var words = D.lang === 'zh' ? seg.split('') : seg.split(' ');
+        var line = '';
+        for (var wi = 0; wi < words.length; wi++) {
+          var sep = (D.lang === 'zh' || !line) ? '' : ' ';
+          var test = line + sep + words[wi];
+          if (ctx.measureText(test).width > 860 && line) { ctx.fillText(line, 540, y); y += 44; line = words[wi]; }
+          else { line = test; }
+        }
+        if (line) { ctx.fillText(line, 540, y); y += 44; }
+      }
+      ctx.fillStyle = 'rgba(246,220,150,0.85)'; ctx.font = '600 24px ' + serifFont;
+      ctx.fillText(D.lang === 'vi' ? 'Kính mà không mê — Tin mà vẫn tự chủ' : (D.lang === 'en' ? 'Respect without superstition · Living Heritage' : '敬而不迷 · 信而自主'), 540, 1225);
+      ctx.fillStyle = 'rgba(230,181,82,0.72)'; ctx.font = '600 22px system-ui,sans-serif';
+      ctx.fillText('daomau.adela.com.vn', 540, 1270);
+      try {
+        var a = document.createElement('a');
+        a.download = 'sao-chieu-menh-2027-' + d.year + '.png';
+        a.href = cv.toDataURL('image/png');
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        tEl.textContent = D.lang === 'vi' ? 'Đã tải ảnh thẻ sao 2027 (PNG)!' : (D.lang === 'en' ? 'Downloaded 2027 star card PNG!' : '已下载星宿卡 PNG！');
+      } catch (e) { tEl.textContent = 'PNG export error'; }
     };
   }
 
